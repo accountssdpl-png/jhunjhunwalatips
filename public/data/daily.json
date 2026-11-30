@@ -1,16 +1,24 @@
 {
- "updatedAt": "2026-11-27T17:50:00+05:30",
+ "updatedAt": "2026-11-30T07:50:00+05:30",
  "brief": {
-  "date": "Friday, 27 November 2026",
-  "asOf": "Closing levels: Friday 27 Nov 2026 (NSE/BSE close, 3:30 PM IST; HDFC Sky, Upstox, Business Today, Marketcalls) · India VIX: sources differ (16.52–16.68); HDFC Sky close report used · FII/DII provisional figures for 27 Nov not yet published in the sources read by ~5:30 PM IST (latest: 26 Nov, DalalOS/NiftyTrader) · Asia: Fri 27 Nov close (HDFC Sky, AP via KSAT) · Europe: around India close (Marketcalls) · US: half-day session after Thanksgiving, futures at India close (Marketcalls)",
+  "date": "Monday, 30 November 2026",
+  "asOf": "Index levels: Friday 27 Nov close (HDFC Sky, Upstox, Univest; India VIX from the HDFC Sky close report used in Friday's evening update) · GIFT Nifty: 6:48 AM IST (Upstox) · Asia: Mon 30 Nov morning trade (Upstox 7:14 AM IST, TradingKey, Reuters via KFGO) · US: Fri 27 Nov half-day close (JBizNews) · FII/DII: 27 Nov provisional (Tapetide, Upstox)",
   "indices": [
+   {
+    "name": "GIFT NIFTY",
+    "val": 25884,
+    "chg": null,
+    "pct": 0.3,
+    "note": "At 6:48 AM IST GIFT Nifty was 0.3% higher at 25,884, about 277 points above Nifty's Friday close — pointing to a possible gap-up open (Upstox). On Friday at 3:30 PM it was 25,670 (HDFC Sky).",
+    "gift": true
+   },
    {
     "name": "NIFTY 50",
     "sym": "NSEI.INDX",
     "val": 25607.2,
     "chg": -277.3,
     "pct": -1.07,
-    "note": "Day range 25,565.90–25,909.15; closed near the low (HDFC Sky, Angel One). Week: −0.75%, first weekly fall after four weeks of gains (HDFC Sky, Business Today)"
+    "note": "Friday close (HDFC Sky, Upstox). Week −0.7%, ending a four-week winning run (Business Today)"
    },
    {
     "name": "SENSEX",
@@ -18,7 +26,7 @@
     "val": 83339.26,
     "chg": -989.33,
     "pct": -1.17,
-    "note": "Day low 83,208.33 (Upstox, HDFC Sky)"
+    "note": "Friday close (HDFC Sky, Upstox). Week −0.6% (Business Today)"
    },
    {
     "name": "NIFTY BANK",
@@ -26,103 +34,103 @@
     "val": 63040.9,
     "chg": -494.4,
     "pct": -0.78,
-    "note": "Day low 62,957.70 (Marketcalls, HDFC Sky); points worked out from Thursday's 63,535.30"
+    "note": "Friday close (Univest, HDFC Sky)"
    },
    {
     "name": "INDIA VIX",
     "val": 16.68,
     "chg": null,
     "pct": -0.95,
-    "note": "Close 16.68 per HDFC Sky close report (Upstox 16.66, Marketcalls 16.52)"
+    "note": "Friday close per the HDFC Sky close report (sources differed: 16.52–16.68)"
    }
   ],
-  "whyLbl": "Why the market fell on Friday",
+  "whyLbl": "What matters for Monday's open",
   "why": [
    {
-    "b": "IT −1.88%",
-    "t": "Profit-taking in IT after Thursday's rally: HCL Tech −3.03%, Infosys −2.68%, TCS −2.57% (HDFC Sky, Angel One, Marketcalls)."
+    "b": "GIFT +277 pts",
+    "t": "GIFT Nifty at 25,884 at 6:48 AM IST, about 277 points above Nifty's 25,607 Friday close, hints at a gap-up start (Upstox)."
    },
    {
-    "b": "Brent ~$97",
-    "t": "Brent rose to about $97.3 (+0.8%) on West Asia tension, reviving inflation worries before the RBI policy (HDFC Sky, Marketcalls)."
+    "b": "Wall St rally",
+    "t": "US stocks rose sharply in Friday's half-day session: Nasdaq +2.31%, S&P 500 +1.60%, Dow +1.18% (JBizNews); US futures were higher again on Monday (Reuters via KFGO)."
    },
    {
-    "b": "₹92.98",
-    "t": "The rupee fell 60 paise to 92.98 per dollar (provisional), its weakest level 93.01 (HDFC Sky)."
+    "b": "KOSPI +3.8%",
+    "t": "Asia is strongly higher this morning: KOSPI +3.8%, Nikkei +1.7%, Hang Seng +0.5%; Shanghai −0.1% (Upstox, 7:14 AM IST)."
    },
    {
-    "b": "Rates & tariffs",
-    "t": "Markets expect a possible US Fed hike on 8–9 Dec after US core PCE inflation of 3.3%; the US has proposed tariffs of up to 20% on 14 partners including India (HDFC Sky)."
+    "b": "FII +₹1,634 cr",
+    "t": "FIIs bought ₹1,634 cr in cash on Friday while DIIs sold ₹556 cr; FII net buying in November is ₹1,29,579 cr so far (Tapetide, Upstox)."
    },
    {
-    "b": "Shriram −3.99%",
-    "t": "Financials and autos were sold: Shriram Finance was the top Nifty loser and Bajaj Auto fell 3.36%; autos fell for a second day (Angel One, Marketcalls)."
+    "b": "GDP today",
+    "t": "India's July–September (Q2 FY27) GDP data is due today after market hours, with October IIP; economists polled expect about 7.6% growth vs 7.8% in Apr–Jun (Univest, Upstox)."
    },
    {
-    "b": "Breadth positive",
-    "t": "Despite the fall in large caps, Midcap 100 rose 0.10% and Smallcap 100 0.56%; NSE advances 2,119 vs declines 1,514 (HDFC Sky, Upstox)."
+    "b": "RBI 2–4 Dec",
+    "t": "The RBI policy meeting runs 2–4 Dec; Upstox says a 25 bp repo-rate hike to 5.75% is expected. Brent settled at $95.44 on Friday (KuCoin/Reuters) and the rupee closed at 92.98 (HDFC Sky)."
    }
   ],
-  "asiaLbl": "Global cues: Asia close and Europe around India close, Fri 27 Nov; US half-day session",
+  "asiaLbl": "Global cues: US close Fri 27 Nov (half day); Asia Monday morning, 30 Nov",
   "asia": [
+   {
+    "n": "S&P 500",
+    "c": "🇺🇸 US",
+    "v": "7,297.49",
+    "p": 1.6,
+    "mon": "Fri close, half-day (JBizNews)"
+   },
+   {
+    "n": "Nasdaq",
+    "c": "🇺🇸 US",
+    "v": "24,129.50",
+    "p": 2.31,
+    "mon": "Fri close (JBizNews)"
+   },
+   {
+    "n": "Dow Jones",
+    "c": "🇺🇸 US",
+    "v": "50,774.94",
+    "p": 1.18,
+    "mon": "Fri close (JBizNews)"
+   },
    {
     "n": "Nikkei 225",
     "c": "🇯🇵 Japan",
-    "v": "58,711.11",
-    "p": 2.11,
-    "mon": "Close (HDFC Sky, AP)"
+    "v": "59,642.40",
+    "p": 1.59,
+    "mon": "Mon morning (TradingKey); Upstox +1.7% at 7:14 AM IST"
    },
    {
     "n": "KOSPI",
     "c": "🇰🇷 South Korea",
-    "v": "4,915.68",
-    "p": 4.34,
-    "mon": "Close (HDFC Sky, AP)"
+    "v": "5,080.79",
+    "p": 3.36,
+    "mon": "Mon morning (TradingKey); Upstox +3.8% at 7:14 AM IST"
    },
    {
     "n": "Hang Seng",
     "c": "🇭🇰 Hong Kong",
-    "v": "22,694.77",
-    "p": 2.11,
-    "mon": "Close (HDFC Sky)"
+    "v": "—",
+    "p": 0.5,
+    "mon": "Mon morning, level not given (Upstox)"
    },
    {
     "n": "Shanghai",
     "c": "🇨🇳 China",
-    "v": "3,606.49",
-    "p": 3.73,
-    "mon": "Close (HDFC Sky)"
+    "v": "—",
+    "p": -0.1,
+    "mon": "Mon morning, level not given (Upstox)"
    },
    {
     "n": "Taiwan",
     "c": "🇹🇼 Taiwan",
     "v": "39,308.08",
     "p": 0.4,
-    "mon": "Close (HDFC Sky)"
-   },
-   {
-    "n": "DAX",
-    "c": "🇩🇪 Germany",
-    "v": "25,437.32",
-    "p": 0.88,
-    "mon": "Around India close (Marketcalls)"
-   },
-   {
-    "n": "FTSE 100",
-    "c": "🇬🇧 UK",
-    "v": "10,688.89",
-    "p": 0.75,
-    "mon": "Around India close (Marketcalls)"
-   },
-   {
-    "n": "S&P 500 fut",
-    "c": "🇺🇸 US",
-    "v": "7,330.50",
-    "p": 1.87,
-    "mon": "Futures at India close; half-day session today (Marketcalls, Kotak Neo)"
+    "mon": "Fri close (HDFC Sky); Monday not found"
    }
   ],
-  "weekLbl": "Index and sector moves today, Friday 27 November",
+  "weekLbl": "Index and sector moves in the last session, Friday 27 November",
   "week": [
    {
     "g": "Benchmarks"
@@ -230,132 +238,136 @@
    {
     "d": "26 Nov",
     "v": 5843
+   },
+   {
+    "d": "27 Nov",
+    "v": 1634
    }
   ],
   "totals": [
    [
-    "FII net, 26 Nov",
-    "+₹5,843 cr",
+    "FII net, 27 Nov",
+    "+₹1,634 cr",
     "pos"
    ],
    [
-    "DII net, 26 Nov",
-    "+₹5,631 cr",
+    "DII net, 27 Nov",
+    "−₹556 cr",
+    "neg"
+   ],
+   [
+    "FII net, November till 27 Nov",
+    "+₹1,29,579 cr",
     "pos"
    ],
    [
-    "FII net, November till 26 Nov",
-    "+₹1,27,945 cr",
-    "pos"
-   ],
-   [
-    "DII net, November till 26 Nov",
-    "−₹54,898 cr",
+    "DII net, November till 27 Nov",
+    "−₹55,454 cr",
     "neg"
    ]
   ],
   "news": [
    {
-    "c": "Mahanadi Coalfields",
-    "t": "Listed at ₹134 on NSE, 1.47% below the ₹136 issue price; traded around ₹130–135 in the morning (HDFC Sky)",
-    "p": -1.47
-   },
-   {
-    "c": "Shriram Finance",
-    "t": "Top Nifty loser; the company called talk of an RBI audit baseless (Marketcalls, Angel One)",
-    "p": -3.99
-   },
-   {
-    "c": "Bajaj Auto",
-    "t": "Fell to ₹10,485 as auto stocks declined for a second day (Angel One)",
-    "p": -3.36
-   },
-   {
-    "c": "HCL Tech",
-    "t": "Led the IT sell-off after Thursday's rally; closed ₹1,424.10 (Angel One)",
-    "p": -3.03
-   },
-   {
-    "c": "BEL",
-    "t": "Top Nifty gainer at ₹411.45; Nifty India Defence index up 3.33% (Angel One, HDFC Sky)",
-    "p": 1.72
-   },
-   {
-    "c": "JSW Steel",
-    "t": "Metal stocks rallied; closed ₹1,321.20 (Angel One)",
-    "p": 1.4
-   },
-   {
-    "c": "BEML",
-    "t": "Hit a 52-week high after raising revenue guidance despite a 31% fall in Q2 profit (Kotak Neo, Upstox)",
+    "c": "Zee Entertainment",
+    "t": "₹600 cr buyback at ₹91 a share opens 1–7 Dec (Impressive Times)",
     "p": null
    },
    {
-    "c": "Gokaldas Exports",
-    "t": "Touched ₹818.85, up 10.91% intraday (Business Today)",
-    "p": 10.91
+    "c": "Suzlon",
+    "t": "Won India's first wind repowering project, from the Tata Group (Impressive Times)",
+    "p": null
+   },
+   {
+    "c": "Tata Sons",
+    "t": "Board meets today on the proposed listing and governance issues with Tata Trusts (Impressive Times)",
+    "p": null
+   },
+   {
+    "c": "KEC International",
+    "t": "New orders worth ₹1,407 cr (Impressive Times)",
+    "p": null
+   },
+   {
+    "c": "APL Apollo Tubes",
+    "t": "SEBI extended the deadline for Tata Steel's open offer to 8 Dec from 1 Dec (Impressive Times)",
+    "p": null
+   },
+   {
+    "c": "Quality Power Electrical",
+    "t": "QIP closed at ₹1,458.76 a share (Impressive Times)",
+    "p": null
+   },
+   {
+    "c": "Ujjivan SFB",
+    "t": "RBI extended interim CEO Carol Furtado's term to 28 Feb 2027 (Impressive Times)",
+    "p": null
+   },
+   {
+    "c": "KP Green Engineering",
+    "t": "Orders worth ₹110.54 cr (Impressive Times)",
+    "p": null
    },
    {
     "c": "Bosch",
-    "t": "Record date 23 Dec 2026 for its 1:5 split and 1:3 bonus (Kotak Neo)",
+    "t": "Bonus shares deemed allotted on 24 Dec; tradable from 28 Dec (Impressive Times)",
     "p": null
    },
    {
-    "c": "FMCG stocks",
-    "t": "Fell after a Supreme Court order on warning labels for foods high in sugar, salt or fat; Nifty FMCG −0.93% (Upstox)",
-    "p": -0.93
+    "c": "Shriram Finance",
+    "t": "Was Friday's top Nifty loser, down about 4% (Upstox)",
+    "p": -3.99
    }
   ],
   "cal": [
    {
     "d": "Mon 30 Nov",
-    "t": "India Q2 FY27 (July–September) GDP data (Sylph Corps calendar)."
+    "t": "India Q2 FY27 GDP and October IIP, after market hours (Univest, Business Today)."
    },
    {
     "d": "Tue 1 Dec",
-    "t": "Nifty weekly expiry (Marketcalls, Univest)."
+    "t": "November auto sales, manufacturing PMI, GST collections (Business Today); Nifty weekly expiry (Marketcalls). Matangi Rubber IPO opens, 1–3 Dec, ₹163–172 (Goodreturns)."
    },
    {
     "d": "Wed 2 Dec",
-    "t": "Monomark Engineering (India) IPO opens (Business Today)."
+    "t": "RBI policy meeting begins; Swara Baby Products (₹105–111) and Monomark Engineering (₹60–65) IPOs open (Goodreturns)."
    },
    {
-    "d": "2–4 Dec",
-    "t": "RBI monetary policy meeting; decision on 4 Dec (Sylph Corps, Potoos Research)."
+    "d": "Thu 3 Dec",
+    "t": "Services PMI (Business Today)."
    },
    {
-    "d": "8–9 Dec",
-    "t": "US Fed meeting; markets expect a rate hike (HDFC Sky)."
+    "d": "Fri 4 Dec",
+    "t": "RBI rate decision; US non-farm payrolls, +90k forecast (Business Today, Upstox)."
    }
   ],
   "levels": [
    {
     "h": "Nifty 50 · 25,607",
-    "t": "No named analyst levels found by 5:30 PM. Volume-profile context (Marketcalls): support at Friday's low 25,566; resistance 25,620–25,819, then 25,777–25,906. Options open interest for 1 Dec expiry: heaviest calls at 26,000, heaviest puts at 25,000 (Marketcalls) / 25,500 (Univest)."
+    "t": "Sudeep Shah (SBI Securities): support 25,430–25,460, then 25,300; resistance 25,750–25,780, then 25,950 (Business Today). Mehul Kothari (Anand Rathi): support 25,500 / 25,300 / 25,000; resistance 26,000–26,400 (Anand Rathi). Kranthi Bathini (WealthMills Securities): resistance 26,000 (Business Today)."
    },
    {
     "h": "Bank Nifty · 63,041",
-    "t": "Volume-profile context (Marketcalls): support 62,958 then 62,546; resistance 63,135, 63,590, then 63,625–63,970."
+    "t": "Mehul Kothari (Anand Rathi): support 62,500, then 61,000–60,000; resistance 64,000–65,000 (Anand Rathi)."
    }
   ],
   "commodities": {
-   "asOf": "MCX gold/silver Dec futures and COMEX gold/silver: 27 Nov, 4:10–4:51 PM IST (Upstox gold tracker) · MCX crude: 12:52 PM IST (DD India) · Brent, WTI: around India close (HDFC Sky) · USD/INR: 27 Nov close, provisional (HDFC Sky). MCX copper, natural gas: not found.",
+   "asOf": "Brent, WTI: Fri 27 Nov settle (KuCoin/Reuters, FinanceFeeds) · Gold: COMEX Feb settle and spot, Fri 27 Nov (FinanceFeeds) · Silver: spot, 27 Nov (USAGOLD) · USD/INR: 27 Nov close, provisional (HDFC Sky). MCX gold/silver/crude/copper/natural gas: fresh prices not found this morning; Friday's MCX levels are in Friday's evening update.",
    "mcx": [
     {
      "n": "Gold",
-     "u": "₹ / 10 g · Dec fut, 4:51 PM",
+     "u": "₹ / 10 g · Dec fut, Fri 27 Nov, 4:51 PM",
      "v": "₹1,28,475",
      "p": 3.14
     },
     {
      "n": "Silver",
-     "u": "₹ / kg · Dec fut, 4:51 PM",
+     "u": "₹ / kg · Dec fut, Fri 27 Nov, 4:51 PM",
      "v": "₹1,54,052",
      "p": 5.63
     },
     {
      "n": "Crude oil",
-     "u": "₹ / bbl · Dec fut, 12:52 PM",
+     "u": "₹ / bbl · Dec fut, Fri 27 Nov, 12:52 PM",
      "v": "₹8,036",
      "p": 2.08
     }
@@ -363,27 +375,27 @@
    "intl": [
     {
      "n": "Brent crude",
-     "u": "$ / barrel · India close",
-     "v": "$97.31",
-     "p": 0.77
+     "u": "$ / barrel · Fri settle (Jan)",
+     "v": "$95.44",
+     "p": -1.2
     },
     {
      "n": "WTI crude",
-     "u": "$ / barrel · India close",
-     "v": "$85.83",
-     "p": 2.57
+     "u": "$ / barrel · Fri settle",
+     "v": "$83.08",
+     "p": null
     },
     {
      "n": "COMEX gold",
-     "u": "$ / oz · 4:10 PM IST",
-     "v": "$3,670",
-     "p": 3.8
+     "u": "$ / oz · Feb settle, Fri",
+     "v": "$3,668.50",
+     "p": null
     },
     {
-     "n": "COMEX silver",
-     "u": "$ / oz · 4:10 PM IST",
-     "v": "$44.11",
-     "p": 10.1
+     "n": "Spot silver",
+     "u": "$ / oz · 27 Nov",
+     "v": "$43.75",
+     "p": 5.66
     },
     {
      "n": "USD / INR",
@@ -395,96 +407,100 @@
   },
   "sources": [
    [
+    "Upstox: GIFT Nifty hints gap-up open on 30 Nov",
+    "https://upstox.com/news/market-news/stocks/green-start-for-indian-markets-today-gift-nifty-futures-hint-gap-up-open-on-nov-30-key-things-investors-need-to-track/article-204126/"
+   ],
+   [
+    "HDFC Sky: GIFT Nifty signals soft start (27 Nov close)",
+    "https://hdfcsky.com/news/gift-nifty-points-to-weaker-start-for-sensex-nifty-on-monday"
+   ],
+   [
     "HDFC Sky: Sensex falls 989 pts, Nifty ends at 25,607",
     "https://hdfcsky.com/news/sensex-falls-989-pts-nifty-ends-at-25607-on-profit-booking-rupee-weakness-global-rate-worries"
-   ],
-   [
-    "Business Today: Closing bell, 27 Nov",
-    "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-plunges-989-pts-nifty-ends-at-25607-what-fridays-market-fall-reflects-569980-2026-11-27"
-   ],
-   [
-    "Kotak Neo: closing bell, 27 Nov",
-    "https://www.kotakneo.com/news/market-news/sensex-and-nifty-fall-amid-domestic-and-global-headwinds/"
-   ],
-   [
-    "Marketcalls: post-market report, 27 Nov 2026",
-    "https://www.marketcalls.in/futures-and-options/post-market-report-27-november-2026.html"
-   ],
-   [
-    "Marketcalls: Nifty value area",
-    "https://www.marketcalls.in/futures-and-options/nifty-value-area-recovery-stalls-friday.html"
    ],
    [
     "HDFC Sky: India VIX, 27 Nov",
     "https://hdfcsky.com/news/india-vix-falls-1-48percent-to-16-60-despite-sharp-equity-market-losses-and-rising-crude"
    ],
    [
+    "Univest: market prediction for Monday 30 Nov",
+    "https://univest.in/blogs/stock-market-prediction-for-tomorrow-live"
+   ],
+   [
+    "Business Today: markets next week",
+    "https://www.businesstoday.in/markets/stocks/story/markets-next-week-sensex-nifty-snap-four-week-winning-run-crude-oil-rbi-policy-gdp-data-in-focus-570115-2026-11-29"
+   ],
+   [
+    "Upstox: week ahead — RBI policy, GDP, FIIs",
+    "https://upstox.com/news/market-news/trading/week-ahead-rbi-monetary-policy-india-gdp-fi-is-activity-among-key-market-triggers-to-watch/article-204122/"
+   ],
+   [
+    "TradingKey: Japan, South Korea stocks rally",
+    "https://www.tradingkey.com/analysis/stocks/more/262326775-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
+   ],
+   [
+    "Reuters via KFGO: Asia shares extend rally",
+    "https://kfgo.com/2026/11/29/asia-shares-extend-rally-nvidia-remains-a-risk/"
+   ],
+   [
+    "JBizNews: US stocks close sharply higher, 27 Nov",
+    "https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/"
+   ],
+   [
+    "KuCoin (Reuters): OPEC+ delays 2027 decision; Brent settle",
+    "https://www.kucoin.com/news/flash/opec-delays-2027-production-strategy-decision-until-june"
+   ],
+   [
+    "FinanceFeeds: gold price today",
+    "https://financefeeds.com/gold-price-today-3653-sunday-week-ahead-6-percent-november-loss-payrolls-4-december-bull-3742-bear-3567/"
+   ],
+   [
+    "USAGOLD: silver surges 5.7%, 27 Nov",
+    "https://www.usagold.com/daily-precious-metals-market-report-november-27-2026/"
+   ],
+   [
+    "Upstox: gold price tracker, 27 Nov (MCX)",
+    "https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-27-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullion-market-silver-prices-today/liveblog-204059/"
+   ],
+   [
+    "DD India: crude oil futures (MCX)",
+    "https://ddindia.co.in/2026/11/crude-oil-futures-rise-tracking-global-trends-2/"
+   ],
+   [
     "HDFC Sky: rupee settles at 92.98",
     "https://hdfcsky.com/news/rupee-nosedives-60-paise-to-settle-at-92-98-against-us-dollar"
    ],
    [
-    "HDFC Sky: Mahanadi Coalfields listing",
-    "https://hdfcsky.com/news/mahanadi-coalfields-shares-list-at-rs-134-on-nse-1-47-percent-below-ipo-price"
+    "Tapetide: FII and DII flows, November 2026",
+    "https://tapetide.com/insight/reports/fii-dii-flows/2026-11"
    ],
    [
-    "Upstox: market wrap, 27 Nov",
-    "https://upstox.com/news/market-news/stocks/market-wrap-nov-27-sensex-tanks-989-pts-nifty-50-ends-at-25-607-as-it-stock-drag-shriram-finance-top-loser/article-204099/"
+    "Impressive Times: stocks to watch on 30 Nov",
+    "https://impressivetimes.com/latest/suzlon-tata-group-and-zee-entertainment-among-stocks-to-watch-on-november-30/"
    ],
    [
-    "Upstox: top gainers and losers, 27 Nov",
-    "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-nov-27-shriram-finance-falls-4-bajaj-auto-hcl-tech-down-3-bel-up-2-check-full-list/article-204103/"
+    "Goodreturns: IPO calendar next week",
+    "https://www.goodreturns.in/personal-finance/ipo-calendar-next-week-6-new-ipos-to-open-from-december-1-swara-baby-products-matangi-rubber-amon-1550351.html"
    ],
    [
-    "Angel One: top gainers and losers, 27 Nov",
-    "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-november-27-2026-bharat-electronics-and-jsw-steel-gain-while-shriram-finance-drops-over-3"
+    "Anand Rathi: share market prediction for Monday",
+    "https://anandrathi.com/blog/share-market-prediction-tomorrow"
    ],
    [
-    "Upstox: gold price tracker, 27 Nov",
-    "https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-27-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullion-market-silver-prices-today/liveblog-204059/"
+    "Marketcalls: post-market report, 27 Nov 2026",
+    "https://www.marketcalls.in/futures-and-options/post-market-report-27-november-2026.html"
    ],
    [
-    "DD India: crude oil futures",
-    "https://ddindia.co.in/2026/11/crude-oil-futures-rise-tracking-global-trends-2/"
+    "NSE holidays 2026 (ClearTax)",
+    "https://cleartax.in/s/nse-holidays-2026"
    ],
    [
-    "AP via KSAT: global shares, 27 Nov",
-    "https://www.ksat.com/business/2026/11/27/asian-shares-mostly-rise-ahead-of-wall-streets-reopening-after-thanksgiving/"
+    "Economic Times: analysts identify stock picks (republished copy read)",
+    "https://thefifthskill.com/nifty-may-take-a-breather-after-rally-analysts-identify-stock-picks/"
    ],
    [
-    "Kotak Neo: US market timings, 27 Nov",
-    "https://www.kotakneo.com/news/global-markets/us-stock-market-timings-november-27-2026-nyse-and-nasdaq-to-close-early-on-black-friday/"
-   ],
-   [
-    "NiftyTrader: FII/DII data",
-    "https://www.niftytrader.in/fii-dii-data"
-   ],
-   [
-    "DalalOS: FII/DII data",
-    "https://dalalos.in/fii-dii"
-   ],
-   [
-    "Univest: Nifty Financial Services for 30 Nov",
-    "https://univest.in/blogs/nifty-financial-services-prediction-for-monday-30-november-2026"
-   ],
-   [
-    "Sylph Corps: India economic calendar 2026",
-    "https://sylphcorpsmedia.com/news/business/india-economic-calendar-2026-rbi-mpc-gdp-budget-cpi-dates"
-   ],
-   [
-    "Potoos Research: RBI MPC 2–4 Dec 2026",
-    "https://www.potoosresearch.in/news/rbi-mpc-meeting-2-to-4-december-2026/"
-   ],
-   [
-    "IIFL: Nifty Total Market constituents, 27 Nov (call outcomes)",
-    "https://www.indiainfoline.com/markets/nse/nifty-total-market/indices/76394"
-   ],
-   [
-    "Moneycontrol via TradingView: Trade spotlight for 27 Nov (research calls)",
-    "https://www.tradingview.com/news/moneycontrol:9318059e1094b:0-trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27/"
-   ],
-   [
-    "Anand Rathi: stocks to buy today (research call)",
-    "https://anandrathi.com/share-market-today/stocks-to-buy-today"
+    "Bajaj Broking: disclaimer (SEBI RA no.)",
+    "https://www.bajajbroking.in/disclaimer"
    ]
   ]
  },
@@ -1622,6 +1638,90 @@
    "publisherReg": "INH000000834",
    "sourceUrl": "https://anandrathi.com/share-market-today/stocks-to-buy-today",
    "note": "Anand Rathi 'stocks to buy today' page titled 27 Nov, last updated 26 Nov 12:53 PM; no analyst named. SEBI RA no. from the disclaimer on the same page.. 27 Nov: range ₹577.5–589.1, close ₹580.9 (IIFL Nifty Total Market page, 4:14 PM); neither hit"
+  },
+  {
+   "exchange": "NSE",
+   "side": "BUY",
+   "status": "open",
+   "cmp": null,
+   "exit": null,
+   "target2": null,
+   "date": "2026-11-30",
+   "timeframe": "Not stated",
+   "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-may-take-a-breather-after-rally-analysts-identify-stock-picks/articleshow/136277953.cms",
+   "publisher": "Bajaj Financial Securities Ltd (Bajaj Broking)",
+   "publisherReg": "INH000010043",
+   "id": "2026-11-30-bajaj-reliance",
+   "stock": "Reliance Industries",
+   "symbol": "RELIANCE",
+   "entry": 1382,
+   "buyRange": "",
+   "target": 1450,
+   "stopLoss": 1339,
+   "note": "Analyst Pabitro Mukherjee, 'Top stocks for the week' (Economic Times, 30 Nov; read on a republished copy at thefifthskill.com). Entry is the current price quoted. SEBI RA no. from bajajbroking.in/disclaimer."
+  },
+  {
+   "exchange": "NSE",
+   "side": "BUY",
+   "status": "open",
+   "cmp": null,
+   "exit": null,
+   "target2": null,
+   "date": "2026-11-30",
+   "timeframe": "Not stated",
+   "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-may-take-a-breather-after-rally-analysts-identify-stock-picks/articleshow/136277953.cms",
+   "publisher": "Bajaj Financial Securities Ltd (Bajaj Broking)",
+   "publisherReg": "INH000010043",
+   "id": "2026-11-30-bajaj-jyoticnc",
+   "stock": "Jyoti CNC Automation",
+   "symbol": "JYOTICNC",
+   "entry": 1058,
+   "buyRange": "",
+   "target": 1150,
+   "stopLoss": 998,
+   "note": "Analyst Pabitro Mukherjee, 'Top stocks for the week' (Economic Times, 30 Nov; read on a republished copy at thefifthskill.com). Entry is the current price quoted. SEBI RA no. from bajajbroking.in/disclaimer."
+  },
+  {
+   "exchange": "NSE",
+   "side": "BUY",
+   "status": "open",
+   "cmp": null,
+   "exit": null,
+   "target2": null,
+   "date": "2026-11-30",
+   "timeframe": "Not stated",
+   "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-may-take-a-breather-after-rally-analysts-identify-stock-picks/articleshow/136277953.cms",
+   "publisher": "LKP Securities Ltd",
+   "publisherReg": "INH000001758",
+   "id": "2026-11-30-lkp-itc",
+   "stock": "ITC",
+   "symbol": "ITC",
+   "entry": 308,
+   "buyRange": "300–308",
+   "target": 355,
+   "stopLoss": 287,
+   "note": "Analyst Vatsal Bhuva, 'Top stocks for the week' (Economic Times, 30 Nov; read on a republished copy at thefifthskill.com). SEBI RA no. as verified earlier from a mirror of the SEBI RA list (esi.in)."
+  },
+  {
+   "exchange": "NSE",
+   "side": "BUY",
+   "status": "open",
+   "cmp": null,
+   "exit": null,
+   "target2": null,
+   "date": "2026-11-30",
+   "timeframe": "Not stated",
+   "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks/news/nifty-may-take-a-breather-after-rally-analysts-identify-stock-picks/articleshow/136277953.cms",
+   "publisher": "LKP Securities Ltd",
+   "publisherReg": "INH000001758",
+   "id": "2026-11-30-lkp-coforge",
+   "stock": "Coforge",
+   "symbol": "COFORGE",
+   "entry": 2075,
+   "buyRange": "2,030–2,075",
+   "target": 2350,
+   "stopLoss": 1930,
+   "note": "Analyst Vatsal Bhuva, 'Top stocks for the week' (Economic Times, 30 Nov; read on a republished copy at thefifthskill.com). SEBI RA no. as verified earlier from a mirror of the SEBI RA list (esi.in)."
   }
  ]
 }
