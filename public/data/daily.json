@@ -1,221 +1,216 @@
 {
- "updatedAt": "2026-11-30T07:50:00+05:30",
+ "updatedAt": "2026-11-30T18:05:00+05:30",
  "brief": {
   "date": "Monday, 30 November 2026",
-  "asOf": "Index levels: Friday 27 Nov close (HDFC Sky, Upstox, Univest; India VIX from the HDFC Sky close report used in Friday's evening update) · GIFT Nifty: 6:48 AM IST (Upstox) · Asia: Mon 30 Nov morning trade (Upstox 7:14 AM IST, TradingKey, Reuters via KFGO) · US: Fri 27 Nov half-day close (JBizNews) · FII/DII: 27 Nov provisional (Tapetide, Upstox)",
+  "asOf": "Closing levels: Monday 30 Nov 2026 (NSE/BSE close, 3:30 PM IST; Marketcalls, HDFC Sky, NationPress, Goodreturns, Upstox) · India VIX: sources differ (16.16–16.23) · FII/DII provisional figures for 30 Nov not yet published in the sources read by ~5:45 PM IST (latest: 27 Nov, Tapetide, Kotak Neo) · Asia: Mon 30 Nov close (HDFC Sky, Marketcalls) · Europe and US futures: 10:40 GMT, ~40 min after India close (Newsquawk) · GDP: released 30 Nov after market hours (Business Today)",
   "indices": [
-   {
-    "name": "GIFT NIFTY",
-    "val": 25884,
-    "chg": null,
-    "pct": 0.3,
-    "note": "At 6:48 AM IST GIFT Nifty was 0.3% higher at 25,884, about 277 points above Nifty's Friday close — pointing to a possible gap-up open (Upstox). On Friday at 3:30 PM it was 25,670 (HDFC Sky).",
-    "gift": true
-   },
    {
     "name": "NIFTY 50",
     "sym": "NSEI.INDX",
-    "val": 25607.2,
-    "chg": -277.3,
-    "pct": -1.07,
-    "note": "Friday close (HDFC Sky, Upstox). Week −0.7%, ending a four-week winning run (Business Today)"
+    "val": 26150.55,
+    "chg": 543.35,
+    "pct": 2.12,
+    "note": "Opened 25,785.70, low 25,729.65, closed at the day's high; first close above 26,000 since January; 0.84% below the 26,373.20 record (HDFC Sky, Marketcalls, NationPress)"
    },
    {
     "name": "SENSEX",
     "sym": "BSESN.INDX",
-    "val": 83339.26,
-    "chg": -989.33,
-    "pct": -1.17,
-    "note": "Friday close (HDFC Sky, Upstox). Week −0.6% (Business Today)"
+    "val": 85021.02,
+    "chg": 1681.76,
+    "pct": 2.02,
+    "note": "Previous close 83,339.26 (NationPress, HDFC Sky, Upstox). Nifty and Sensex each up about 12% in November, the best November in 21 years (NationPress)"
    },
    {
     "name": "NIFTY BANK",
     "sym": "NSEBANK.INDX",
-    "val": 63040.9,
-    "chg": -494.4,
-    "pct": -0.78,
-    "note": "Friday close (Univest, HDFC Sky)"
+    "val": 64787.15,
+    "chg": null,
+    "pct": 2.77,
+    "note": "Within 0.62% of its 65,193.40 52-week high (HDFC Sky); record monthly gain of about 18.5% in November (Business Today)"
    },
    {
     "name": "INDIA VIX",
-    "val": 16.68,
+    "val": 16.16,
     "chg": null,
-    "pct": -0.95,
-    "note": "Friday close per the HDFC Sky close report (sources differed: 16.52–16.68)"
+    "pct": -2.39,
+    "note": "Marketcalls; HDFC Sky has 16.23 (−1.91%)"
    }
   ],
-  "whyLbl": "What matters for Monday's open",
+  "whyLbl": "Why the market rallied on Monday",
   "why": [
    {
-    "b": "GIFT +277 pts",
-    "t": "GIFT Nifty at 25,884 at 6:48 AM IST, about 277 points above Nifty's 25,607 Friday close, hints at a gap-up start (Upstox)."
+    "b": "Nifty +2.1%",
+    "t": "Nifty jumped 543 points to 26,150.55 and Sensex 1,682 points to 85,021.02; 41 of 50 Nifty stocks rose (HDFC Sky, Upstox)."
    },
    {
-    "b": "Wall St rally",
-    "t": "US stocks rose sharply in Friday's half-day session: Nasdaq +2.31%, S&P 500 +1.60%, Dow +1.18% (JBizNews); US futures were higher again on Monday (Reuters via KFGO)."
+    "b": "Tech rebound",
+    "t": "HDFC Sky credits a rebound in global tech stocks; Asia rallied hard — KOSPI +6.2%, Taiwan +4.6%, Nikkei +2.3% (HDFC Sky, Marketcalls)."
    },
    {
-    "b": "KOSPI +3.8%",
-    "t": "Asia is strongly higher this morning: KOSPI +3.8%, Nikkei +1.7%, Hang Seng +0.5%; Shanghai −0.1% (Upstox, 7:14 AM IST)."
+    "b": "Record FII month",
+    "t": "FPIs invested a record ₹1.54 lakh crore in November per BSE data (Goodreturns); NSDL provisional data shows ₹1,56,489 cr (Upstox). The MSCI rebalancing took effect in today's closing session (Upstox, Multibagg)."
    },
    {
-    "b": "FII +₹1,634 cr",
-    "t": "FIIs bought ₹1,634 cr in cash on Friday while DIIs sold ₹556 cr; FII net buying in November is ₹1,29,579 cr so far (Tapetide, Upstox)."
+    "b": "Banks lead",
+    "t": "Nifty Bank +2.77%, PSU Bank +2.70%, Private Bank +2.69%; ICICI Bank +5.75% was the top Nifty gainer (Marketcalls, HDFC Sky)."
    },
    {
-    "b": "GDP today",
-    "t": "India's July–September (Q2 FY27) GDP data is due today after market hours, with October IIP; economists polled expect about 7.6% growth vs 7.8% in Apr–Jun (Univest, Upstox)."
+    "b": "Rupee +69 paise",
+    "t": "The rupee rose 69 paise to 92.29 per dollar, its biggest one-day gain since 12 Oct (Marketcalls, NationPress, HDFC Sky); crude is heading for its first monthly fall in five months (Kotak Neo, Goodreturns)."
    },
    {
-    "b": "RBI 2–4 Dec",
-    "t": "The RBI policy meeting runs 2–4 Dec; Upstox says a 25 bp repo-rate hike to 5.75% is expected. Brent settled at $95.44 on Friday (KuCoin/Reuters) and the rupee closed at 92.98 (HDFC Sky)."
+    "b": "GDP 7.9%",
+    "t": "After market hours, Q2 FY27 GDP growth came in at 7.9%, above the ~7.6% consensus (Business Today, Marketcalls). RBI policy decision on Fri 4 Dec (Upstox)."
    }
   ],
-  "asiaLbl": "Global cues: US close Fri 27 Nov (half day); Asia Monday morning, 30 Nov",
+  "asiaLbl": "Global cues: Asia close and Europe around India close, Mon 30 Nov",
   "asia": [
-   {
-    "n": "S&P 500",
-    "c": "🇺🇸 US",
-    "v": "7,297.49",
-    "p": 1.6,
-    "mon": "Fri close, half-day (JBizNews)"
-   },
-   {
-    "n": "Nasdaq",
-    "c": "🇺🇸 US",
-    "v": "24,129.50",
-    "p": 2.31,
-    "mon": "Fri close (JBizNews)"
-   },
-   {
-    "n": "Dow Jones",
-    "c": "🇺🇸 US",
-    "v": "50,774.94",
-    "p": 1.18,
-    "mon": "Fri close (JBizNews)"
-   },
    {
     "n": "Nikkei 225",
     "c": "🇯🇵 Japan",
-    "v": "59,642.40",
-    "p": 1.59,
-    "mon": "Mon morning (TradingKey); Upstox +1.7% at 7:14 AM IST"
+    "v": "60,070.75",
+    "p": 2.32,
+    "mon": "Mon close (HDFC Sky, Marketcalls)"
    },
    {
     "n": "KOSPI",
     "c": "🇰🇷 South Korea",
-    "v": "5,080.79",
-    "p": 3.36,
-    "mon": "Mon morning (TradingKey); Upstox +3.8% at 7:14 AM IST"
+    "v": "5,221.17",
+    "p": 6.21,
+    "mon": "Mon close (HDFC Sky, Marketcalls)"
    },
    {
     "n": "Hang Seng",
     "c": "🇭🇰 Hong Kong",
-    "v": "—",
-    "p": 0.5,
-    "mon": "Mon morning, level not given (Upstox)"
+    "v": "22,902.43",
+    "p": 0.92,
+    "mon": "Mon close (HDFC Sky, Marketcalls)"
    },
    {
     "n": "Shanghai",
     "c": "🇨🇳 China",
-    "v": "—",
-    "p": -0.1,
-    "mon": "Mon morning, level not given (Upstox)"
+    "v": "3,674.49",
+    "p": 1.89,
+    "mon": "Mon close (HDFC Sky, Marketcalls)"
    },
    {
     "n": "Taiwan",
     "c": "🇹🇼 Taiwan",
-    "v": "39,308.08",
-    "p": 0.4,
-    "mon": "Fri close (HDFC Sky); Monday not found"
+    "v": "41,119.55",
+    "p": 4.61,
+    "mon": "Mon close (HDFC Sky)"
+   },
+   {
+    "n": "STOXX 600",
+    "c": "🇪🇺 Europe",
+    "v": "—",
+    "p": 0.2,
+    "mon": "10:40 GMT (Newsquawk)"
+   },
+   {
+    "n": "DAX",
+    "c": "🇩🇪 Germany",
+    "v": "—",
+    "p": 0.1,
+    "mon": "10:40 GMT (Newsquawk)"
+   },
+   {
+    "n": "FTSE 100",
+    "c": "🇬🇧 UK",
+    "v": "—",
+    "p": 0.2,
+    "mon": "10:40 GMT (Newsquawk)"
+   },
+   {
+    "n": "S&P 500 futures",
+    "c": "🇺🇸 US",
+    "v": "—",
+    "p": 0.5,
+    "mon": "10:40 GMT (Newsquawk); Nasdaq 100 futures +0.9%"
    }
   ],
-  "weekLbl": "Index and sector moves in the last session, Friday 27 November",
+  "weekLbl": "Index and sector moves today, Monday 30 November",
   "week": [
    {
     "g": "Benchmarks"
    },
    {
     "n": "Nifty 50",
-    "v": -1.07
+    "v": 2.12
    },
    {
     "n": "Sensex",
-    "v": -1.17
+    "v": 2.02
    },
    {
     "n": "Nifty Bank",
-    "v": -0.78
+    "v": 2.77
    },
    {
     "g": "Broader market"
    },
    {
     "n": "Midcap 100",
-    "v": 0.1
+    "v": 1.83
    },
    {
     "n": "Smallcap 100",
-    "v": 0.56
+    "v": 0.92
    },
    {
     "g": "Sectors"
    },
    {
-    "n": "India Defence",
-    "v": 3.33
-   },
-   {
-    "n": "Metal",
-    "v": 1.4
-   },
-   {
-    "n": "Chemicals",
-    "v": 1.37
-   },
-   {
-    "n": "Media",
-    "v": 0.53
-   },
-   {
-    "n": "Consumer Durables",
-    "v": 0.26
-   },
-   {
-    "n": "Energy",
-    "v": 0.16
-   },
-   {
-    "n": "Pharma",
-    "v": -0.4
+    "n": "Realty",
+    "v": 2.73
    },
    {
     "n": "PSU Bank",
-    "v": -0.4
-   },
-   {
-    "n": "FMCG",
-    "v": -0.93
+    "v": 2.7
    },
    {
     "n": "Private Bank",
-    "v": -1.12
+    "v": 2.69
+   },
+   {
+    "n": "India Defence",
+    "v": 2.6
+   },
+   {
+    "n": "Pharma",
+    "v": 2.56
    },
    {
     "n": "Financial Services",
-    "v": -1.33
-   },
-   {
-    "n": "Realty",
-    "v": -1.43
-   },
-   {
-    "n": "Auto",
-    "v": -1.48
+    "v": 2.49
    },
    {
     "n": "IT",
-    "v": -1.88
+    "v": 2.09
+   },
+   {
+    "n": "Auto",
+    "v": 1.92
+   },
+   {
+    "n": "Energy",
+    "v": 1.57
+   },
+   {
+    "n": "Metal",
+    "v": 0.95
+   },
+   {
+    "n": "FMCG",
+    "v": 0.85
+   },
+   {
+    "n": "Consumer Durables",
+    "v": -0.16
+   },
+   {
+    "n": "Media",
+    "v": -0.61
    }
   ],
   "fii": [
@@ -246,7 +241,7 @@
   ],
   "totals": [
    [
-    "FII net, 27 Nov",
+    "FII net, 27 Nov (30 Nov not yet out)",
     "+₹1,634 cr",
     "pos"
    ],
@@ -268,239 +263,210 @@
   ],
   "news": [
    {
-    "c": "Zee Entertainment",
-    "t": "₹600 cr buyback at ₹91 a share opens 1–7 Dec (Impressive Times)",
-    "p": null
+    "c": "ICICI Bank",
+    "t": "Top Nifty gainer (Marketcalls, Upstox)",
+    "p": 5.75
    },
    {
-    "c": "Suzlon",
-    "t": "Won India's first wind repowering project, from the Tata Group (Impressive Times)",
-    "p": null
+    "c": "Eternal",
+    "t": "Up to ₹381.80 (Marketcalls, Upstox)",
+    "p": 5.18
    },
    {
-    "c": "Tata Sons",
-    "t": "Board meets today on the proposed listing and governance issues with Tata Trusts (Impressive Times)",
-    "p": null
+    "c": "NTPC",
+    "t": "Up to ₹335.35; plans 4.8 GW of new thermal capacity (Marketcalls, Upstox)",
+    "p": 4.88
    },
    {
-    "c": "KEC International",
-    "t": "New orders worth ₹1,407 cr (Impressive Times)",
+    "c": "Tech Mahindra",
+    "t": "Up to ₹950.50 (Marketcalls, Upstox)",
+    "p": 4.8
+   },
+   {
+    "c": "Tata Consumer",
+    "t": "Top Nifty loser, ₹1,112.20 (Marketcalls, Upstox)",
+    "p": -3.71
+   },
+   {
+    "c": "Adani Ports",
+    "t": "Down to ₹1,854 (Marketcalls, Upstox)",
+    "p": -1.38
+   },
+   {
+    "c": "Lupin",
+    "t": "Up more than 5% on US FDA approval and launch of Sitagliptin tablets (Upstox)",
     "p": null
    },
    {
     "c": "APL Apollo Tubes",
-    "t": "SEBI extended the deadline for Tata Steel's open offer to 8 Dec from 1 Dec (Impressive Times)",
+    "t": "Tata Steel's board meets 1 Dec on the open offer for about 26% (Upstox)",
+    "p": 6.25
+   },
+   {
+    "c": "ITC Hotels",
+    "t": "BAT reportedly selling its 6.3% stake via a ~₹2,288 cr block deal (Multibagg, Upstox)",
+    "p": 6.34
+   },
+   {
+    "c": "Coforge, Meesho, LIC",
+    "t": "Inclusion in MSCI Global Standard index took effect at today's close (Multibagg)",
     "p": null
    },
    {
-    "c": "Quality Power Electrical",
-    "t": "QIP closed at ₹1,458.76 a share (Impressive Times)",
+    "c": "BPCL",
+    "t": "Board approved an Andhra Pradesh refinery-cum-petrochemical complex of about ₹1.27 lakh crore (Upstox)",
     "p": null
    },
    {
-    "c": "Ujjivan SFB",
-    "t": "RBI extended interim CEO Carol Furtado's term to 28 Feb 2027 (Impressive Times)",
-    "p": null
-   },
-   {
-    "c": "KP Green Engineering",
-    "t": "Orders worth ₹110.54 cr (Impressive Times)",
-    "p": null
-   },
-   {
-    "c": "Bosch",
-    "t": "Bonus shares deemed allotted on 24 Dec; tradable from 28 Dec (Impressive Times)",
-    "p": null
-   },
-   {
-    "c": "Shriram Finance",
-    "t": "Was Friday's top Nifty loser, down about 4% (Upstox)",
-    "p": -3.99
+    "c": "Adani Green",
+    "t": "Fell despite subsidiaries signing battery-storage power sale agreements (Multibagg)",
+    "p": -3.76
    }
   ],
   "cal": [
    {
-    "d": "Mon 30 Nov",
-    "t": "India Q2 FY27 GDP and October IIP, after market hours (Univest, Business Today)."
-   },
-   {
     "d": "Tue 1 Dec",
-    "t": "November auto sales, manufacturing PMI, GST collections (Business Today); Nifty weekly expiry (Marketcalls). Matangi Rubber IPO opens, 1–3 Dec, ₹163–172 (Goodreturns)."
+    "t": "Nifty weekly expiry (Marketcalls); Tata Steel board on APL Apollo open offer (Upstox). Matangi Rubber (₹163–172) and A J Packaging SME (₹175–180) IPOs open, 1–3 Dec (Goodreturns)."
    },
    {
     "d": "Wed 2 Dec",
-    "t": "RBI policy meeting begins; Swara Baby Products (₹105–111) and Monomark Engineering (₹60–65) IPOs open (Goodreturns)."
+    "t": "RBI policy meeting begins; Swara Baby Products (₹105–111) and Monomark Engineering (₹60–65) IPOs open, 2–4 Dec; Shree Siddhivinayak Greentech lists (Goodreturns, Upstox)."
    },
    {
     "d": "Thu 3 Dec",
-    "t": "Services PMI (Business Today)."
+    "t": "Vishwas Refoils SME IPO opens, 3–7 Dec (Goodreturns)."
    },
    {
     "d": "Fri 4 Dec",
-    "t": "RBI rate decision; US non-farm payrolls, +90k forecast (Business Today, Upstox)."
+    "t": "RBI rate decision — experts expect a 25 bp repo hike to 5.75%; US November jobs data, +90k consensus; IREDA board on QIP (Upstox)."
    }
   ],
   "levels": [
    {
-    "h": "Nifty 50 · 25,607",
-    "t": "Sudeep Shah (SBI Securities): support 25,430–25,460, then 25,300; resistance 25,750–25,780, then 25,950 (Business Today). Mehul Kothari (Anand Rathi): support 25,500 / 25,300 / 25,000; resistance 26,000–26,400 (Anand Rathi). Kranthi Bathini (WealthMills Securities): resistance 26,000 (Business Today)."
+    "h": "Nifty 50 · 26,151",
+    "t": "Shrikant Chouhan (Kotak Securities), as quoted by Goodreturns: support 26,050 / 26,000; resistance 26,300–26,350; below 26,000 the uptrend becomes vulnerable. Options OI for 1 Dec expiry: biggest calls at 27,000 and 26,500, puts at 25,800 then 25,000 (Marketcalls)."
    },
    {
-    "h": "Bank Nifty · 63,041",
-    "t": "Mehul Kothari (Anand Rathi): support 62,500, then 61,000–60,000; resistance 64,000–65,000 (Anand Rathi)."
+    "h": "Bank Nifty · 64,787",
+    "t": "Hitesh Tailor (Choice Broking): support 63,500–64,000, resistance 65,000–65,500. Sudeep Shah (SBI Securities): support around 64,000–64,100; targets 65,000, then 65,200 (Business Today)."
    }
   ],
   "commodities": {
-   "asOf": "Brent, WTI: Fri 27 Nov settle (KuCoin/Reuters, FinanceFeeds) · Gold: COMEX Feb settle and spot, Fri 27 Nov (FinanceFeeds) · Silver: spot, 27 Nov (USAGOLD) · USD/INR: 27 Nov close, provisional (HDFC Sky). MCX gold/silver/crude/copper/natural gas: fresh prices not found this morning; Friday's MCX levels are in Friday's evening update.",
-   "mcx": [
-    {
-     "n": "Gold",
-     "u": "₹ / 10 g · Dec fut, Fri 27 Nov, 4:51 PM",
-     "v": "₹1,28,475",
-     "p": 3.14
-    },
-    {
-     "n": "Silver",
-     "u": "₹ / kg · Dec fut, Fri 27 Nov, 4:51 PM",
-     "v": "₹1,54,052",
-     "p": 5.63
-    },
-    {
-     "n": "Crude oil",
-     "u": "₹ / bbl · Dec fut, Fri 27 Nov, 12:52 PM",
-     "v": "₹8,036",
-     "p": 2.08
-    }
-   ],
+   "asOf": "COMEX gold/silver: Marketcalls post-market report, 30 Nov · WTI, US natural gas: HDFC Sky close report · USD/INR: 30 Nov close (Marketcalls, NationPress). MCX gold and silver: sources conflicted (₹1.24–1.28 lakh gold), so not shown; MCX crude, copper, natural gas: not found. Brent: sources conflicted ($88.80–96.49), not shown.",
+   "mcx": [],
    "intl": [
     {
-     "n": "Brent crude",
-     "u": "$ / barrel · Fri settle (Jan)",
-     "v": "$95.44",
-     "p": -1.2
-    },
-    {
      "n": "WTI crude",
-     "u": "$ / barrel · Fri settle",
-     "v": "$83.08",
-     "p": null
+     "u": "$ / barrel · India close",
+     "v": "$84.17",
+     "p": 1.31
     },
     {
      "n": "COMEX gold",
-     "u": "$ / oz · Feb settle, Fri",
-     "v": "$3,668.50",
-     "p": null
+     "u": "$ / oz · 30 Nov",
+     "v": "$3,684.20",
+     "p": 1.23
     },
     {
-     "n": "Spot silver",
-     "u": "$ / oz · 27 Nov",
-     "v": "$43.75",
-     "p": 5.66
+     "n": "COMEX silver",
+     "u": "$ / oz · 30 Nov",
+     "v": "$44.22",
+     "p": 2.43
+    },
+    {
+     "n": "US natural gas",
+     "u": "$ / mmBtu · India close",
+     "v": "$3.468",
+     "p": -0.66
     },
     {
      "n": "USD / INR",
-     "u": "₹ per $ · 27 Nov close",
-     "v": "₹92.98",
-     "p": 0.65
+     "u": "₹ per $ · 30 Nov close",
+     "v": "₹92.29",
+     "p": -0.74
     }
    ]
   },
   "sources": [
    [
-    "Upstox: GIFT Nifty hints gap-up open on 30 Nov",
-    "https://upstox.com/news/market-news/stocks/green-start-for-indian-markets-today-gift-nifty-futures-hint-gap-up-open-on-nov-30-key-things-investors-need-to-track/article-204126/"
+    "Marketcalls: post-market report, 30 Nov",
+    "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html"
    ],
    [
-    "HDFC Sky: GIFT Nifty signals soft start (27 Nov close)",
-    "https://hdfcsky.com/news/gift-nifty-points-to-weaker-start-for-sensex-nifty-on-monday"
+    "HDFC Sky: Sensex rallies 1,682 pts, Nifty closes at 26,150",
+    "https://hdfcsky.com/news/sensex-rallies-1682-pts-nifty-closes-at-26150-as-global-tech-rebound-foreign-inflows-banks-lead-charge"
    ],
    [
-    "HDFC Sky: Sensex falls 989 pts, Nifty ends at 25,607",
-    "https://hdfcsky.com/news/sensex-falls-989-pts-nifty-ends-at-25607-on-profit-booking-rupee-weakness-global-rate-worries"
+    "NationPress: Sensex, Nifty log best November in 21 years",
+    "https://www.nationpress.com/business/sensex-nifty-log-best-november-in-21-years"
    ],
    [
-    "HDFC Sky: India VIX, 27 Nov",
-    "https://hdfcsky.com/news/india-vix-falls-1-48percent-to-16-60-despite-sharp-equity-market-losses-and-rising-crude"
+    "Goodreturns: closing bell, 30 Nov",
+    "https://www.goodreturns.in/news/closing-bell-sensex-surges-1-681-points-to-85-021-nifty-reclaims-26-150-on-record-fii-inflows-ban-1550487.html"
    ],
    [
-    "Univest: market prediction for Monday 30 Nov",
-    "https://univest.in/blogs/stock-market-prediction-for-tomorrow-live"
+    "Kotak Neo: closing bell, 30 Nov",
+    "https://www.kotakneo.com/news/market-news/sensex-nifty-close-in-green-as-bulls-return-to-dalal-street/"
    ],
    [
-    "Business Today: markets next week",
-    "https://www.businesstoday.in/markets/stocks/story/markets-next-week-sensex-nifty-snap-four-week-winning-run-crude-oil-rbi-policy-gdp-data-in-focus-570115-2026-11-29"
+    "Upstox: top gainers and losers, 30 Nov",
+    "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-nov-30-icici-bank-rallies-6-eternal-ntpc-jump-5-tata-consumer-products-falls-4-check-list/article-204189/"
+   ],
+   [
+    "Upstox: market wrap, 30 Nov",
+    "https://upstox.com/news/market-news/stocks/market-wrap-nov-30-nifty-50-crosses-26-100-sensex-jumps-1-681-pts-icici-bank-top-gainer/article-204184/"
+   ],
+   [
+    "Upstox: stocks to watch, 30 Nov",
+    "https://upstox.com/news/market-news/stocks/stocks-to-watch-nov-30-tata-group-stocks-apl-apollo-tubes-lupin-itc-hotels-premier-energies-ireda/article-204133/"
+   ],
+   [
+    "Upstox: defence stocks rally, 30 Nov",
+    "https://upstox.com/news/market-news/stocks/hal-paras-defence-dynamatic-defence-stocks-rally-more-than-7-on-nov-30-nifty-india-defence-up-9-this-month/article-204159/"
    ],
    [
     "Upstox: week ahead — RBI policy, GDP, FIIs",
     "https://upstox.com/news/market-news/trading/week-ahead-rbi-monetary-policy-india-gdp-fi-is-activity-among-key-market-triggers-to-watch/article-204122/"
    ],
    [
-    "TradingKey: Japan, South Korea stocks rally",
-    "https://www.tradingkey.com/analysis/stocks/more/262326775-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
+    "Multibagg: top traded value today",
+    "https://www.multibagg.ai/market-pulse/articles/top-traded-value-india-today-cmx35tcht000g2sp206fszgwy"
    ],
    [
-    "Reuters via KFGO: Asia shares extend rally",
-    "https://kfgo.com/2026/11/29/asia-shares-extend-rally-nvidia-remains-a-risk/"
+    "Business Today: Q2 FY27 GDP 7.9%",
+    "https://www.businesstoday.in/india/story/indias-real-gdp-rises-7-9-to-rs81-39-lakh-crore-in-q2-fy27-as-capital-formation-jumps-10-4-570307-2026-11-30"
    ],
    [
-    "JBizNews: US stocks close sharply higher, 27 Nov",
-    "https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/"
-   ],
-   [
-    "KuCoin (Reuters): OPEC+ delays 2027 decision; Brent settle",
-    "https://www.kucoin.com/news/flash/opec-delays-2027-production-strategy-decision-until-june"
-   ],
-   [
-    "FinanceFeeds: gold price today",
-    "https://financefeeds.com/gold-price-today-3653-sunday-week-ahead-6-percent-november-loss-payrolls-4-december-bull-3742-bear-3567/"
-   ],
-   [
-    "USAGOLD: silver surges 5.7%, 27 Nov",
-    "https://www.usagold.com/daily-precious-metals-market-report-november-27-2026/"
-   ],
-   [
-    "Upstox: gold price tracker, 27 Nov (MCX)",
-    "https://upstox.com/news/market-news/commodities/gold-price-tracker-nov-27-mcx-gold-prices-mcx-silver-rates-comex-gold-comex-silver-gold-prices-today-bullion-market-silver-prices-today/liveblog-204059/"
-   ],
-   [
-    "DD India: crude oil futures (MCX)",
-    "https://ddindia.co.in/2026/11/crude-oil-futures-rise-tracking-global-trends-2/"
-   ],
-   [
-    "HDFC Sky: rupee settles at 92.98",
-    "https://hdfcsky.com/news/rupee-nosedives-60-paise-to-settle-at-92-98-against-us-dollar"
+    "Business Today: Nifty Bank record monthly gain",
+    "https://www.businesstoday.in/markets/stocks/story/nifty-bank-surges-10000-pts-in-november-logs-record-monthly-gain-570321-2026-11-30"
    ],
    [
     "Tapetide: FII and DII flows, November 2026",
     "https://tapetide.com/insight/reports/fii-dii-flows/2026-11"
    ],
    [
-    "Impressive Times: stocks to watch on 30 Nov",
-    "https://impressivetimes.com/latest/suzlon-tata-group-and-zee-entertainment-among-stocks-to-watch-on-november-30/"
+    "Kotak Neo: FII/DII data",
+    "https://www.kotakneo.com/share-market-today/fii-dii-data/"
    ],
    [
-    "Goodreturns: IPO calendar next week",
+    "Newsquawk: US opening news, 30 Nov",
+    "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---30th-november-2026"
+   ],
+   [
+    "Goodreturns: IPO calendar, week from 1 Dec",
     "https://www.goodreturns.in/personal-finance/ipo-calendar-next-week-6-new-ipos-to-open-from-december-1-swara-baby-products-matangi-rubber-amon-1550351.html"
    ],
    [
-    "Anand Rathi: share market prediction for Monday",
-    "https://anandrathi.com/blog/share-market-prediction-tomorrow"
+    "Business Standard: Angel One picks 360 ONE, Affle, Zen Tech",
+    "https://www.business-standard.com/markets/news/angel-one-sees-nifty-hurdle-at-26-000-bullish-on-360-one-affle-zen-tech-126113000081_1.html"
    ],
    [
-    "Marketcalls: post-market report, 27 Nov 2026",
-    "https://www.marketcalls.in/futures-and-options/post-market-report-27-november-2026.html"
+    "Angel One research disclaimer (SEBI RA no.)",
+    "https://angelone.in/research-disclaimer"
    ],
    [
-    "NSE holidays 2026 (ClearTax)",
-    "https://cleartax.in/s/nse-holidays-2026"
-   ],
-   [
-    "Economic Times: analysts identify stock picks (republished copy read)",
-    "https://thefifthskill.com/nifty-may-take-a-breather-after-rally-analysts-identify-stock-picks/"
-   ],
-   [
-    "Bajaj Broking: disclaimer (SEBI RA no.)",
-    "https://www.bajajbroking.in/disclaimer"
+    "Stock day ranges: ICICIdirect, Upstox, Equitymaster, 5paisa, INDmoney, Dhan, Kotak Neo (30 Nov quote pages)",
+    "https://www.icicidirect.com/stocks/reliance-industries-ltd-share-price"
    ]
   ]
  },
@@ -524,7 +490,7 @@
    "publisher": "YES Securities (India) Ltd",
    "publisherReg": "INH000002376",
    "sourceUrl": "https://www.businesstoday.in/markets/trending-stocks/story/dmart-dabur-dlf-how-to-trade-these-buzzing-stocks-check-key-levels-targets-stop-loss-569595-2026-11-26",
-   "note": "Analyst Laxmikant Shukla; Business Today 26 Nov 10:22 AM. SEBI RA no. from YES Securities' standard disclaimer (yesinvest.in). 26 Nov outcome not yet checked. 27 Nov: range ₹3,497.5–3,567, close ₹3,541.3 (Trendlyne, Nirmal Bang); neither hit"
+   "note": "Analyst Laxmikant Shukla; Business Today 26 Nov 10:22 AM. SEBI RA no. from YES Securities' standard disclaimer (yesinvest.in). 26 Nov outcome not yet checked. 27 Nov: range ₹3,497.5–3,567, close ₹3,541.3 (Trendlyne, Nirmal Bang); neither hit. 30 Nov: range ₹3,540–3,614.8, close ₹3,614.8 (Upstox, Equitymaster); neither hit"
   },
   {
    "exchange": "NSE",
@@ -545,7 +511,7 @@
    "publisher": "YES Securities (India) Ltd",
    "publisherReg": "INH000002376",
    "sourceUrl": "https://www.businesstoday.in/markets/trending-stocks/story/dmart-dabur-dlf-how-to-trade-these-buzzing-stocks-check-key-levels-targets-stop-loss-569595-2026-11-26",
-   "note": "Analyst Laxmikant Shukla; Business Today 26 Nov 10:22 AM. SEBI RA no. from YES Securities' standard disclaimer (yesinvest.in). 26 Nov outcome not yet checked. 27 Nov: range ₹411–417.35, close ₹412.75 (INDmoney, Nirmal Bang); neither hit"
+   "note": "Analyst Laxmikant Shukla; Business Today 26 Nov 10:22 AM. SEBI RA no. from YES Securities' standard disclaimer (yesinvest.in). 26 Nov outcome not yet checked. 27 Nov: range ₹411–417.35, close ₹412.75 (INDmoney, Nirmal Bang); neither hit. 30 Nov: range ₹406–415, close ₹405.8 (5paisa, last price); neither hit"
   },
   {
    "exchange": "NSE",
@@ -566,7 +532,7 @@
    "publisher": "IDBI Capital Markets & Securities Ltd",
    "publisherReg": "INH000002459",
    "sourceUrl": "https://www.businesstoday.in/markets/trending-stocks/story/lupin-dabur-laurus-labs-top-stocks-to-trade-check-key-levels-targets-stop-loss-569562-2026-11-26",
-   "note": "No analyst named; Business Today 26 Nov 7:40 AM. SEBI RA no. from an IDBI Capital research report disclaimer. 26 Nov outcome not yet checked. 27 Nov: range ₹411–417.35, close ₹412.75 (INDmoney, Nirmal Bang); neither hit"
+   "note": "No analyst named; Business Today 26 Nov 7:40 AM. SEBI RA no. from an IDBI Capital research report disclaimer. 26 Nov outcome not yet checked. 27 Nov: range ₹411–417.35, close ₹412.75 (INDmoney, Nirmal Bang); neither hit. 30 Nov: range ₹406–415, close ₹405.8 (5paisa, last price); neither hit"
   },
   {
    "exchange": "NSE",
@@ -587,14 +553,14 @@
    "publisher": "Canara Bank Securities Ltd",
    "publisherReg": "INH000001253",
    "sourceUrl": "https://www.businesstoday.in/markets/trending-stocks/story/lupin-dabur-laurus-labs-top-stocks-to-trade-check-key-levels-targets-stop-loss-569562-2026-11-26",
-   "note": "No analyst named; Business Today 26 Nov 7:40 AM; entry is the CMP quoted (no buy range given). SEBI RA no. from a mirror of the SEBI RA list (esi.in). 26 Nov outcome not yet checked. 27 Nov: range ₹2,495.7–2,532, close ₹2,504.4 (Nirmal Bang, Trendlyne); neither hit"
+   "note": "No analyst named; Business Today 26 Nov 7:40 AM; entry is the CMP quoted (no buy range given). SEBI RA no. from a mirror of the SEBI RA list (esi.in). 26 Nov outcome not yet checked. 27 Nov: range ₹2,495.7–2,532, close ₹2,504.4 (Nirmal Bang, Trendlyne); neither hit. 30 Nov: range ₹2,468.1–2,538.1, close ₹2,505.5 (Equitymaster, NSE 3:15 PM); neither hit"
   },
   {
    "exchange": "NSE",
    "side": "BUY",
-   "status": "open",
+   "status": "sl",
    "cmp": null,
-   "exit": null,
+   "exit": 5550,
    "publisher": "LKP Securities Ltd",
    "publisherReg": "INH000001758",
    "sourceUrl": "https://www.tradingview.com/news/moneycontrol:0652b9301094b:0-trade-spotlight-how-should-you-trade-hero-motocorp-interglobe-aviation-eternal-belrise-industries-endurance-technologies-and-others-on-november-26/",
@@ -608,7 +574,7 @@
    "target": 6000,
    "target2": null,
    "stopLoss": 5550,
-   "note": "Analyst Vatsal Bhuva; call for the 26 Nov session (Moneycontrol Trade Spotlight). SEBI RA no. from a mirror of the SEBI RA list (esi.in). 26 Nov: range ₹5,608–5,700, close ₹5,625 (ICICIdirect, 5paisa); neither target nor stop-loss hit. 27 Nov: range ₹5,610.2–5,700, close ₹5,659.6 (ICICIdirect, Nirmal Bang); neither hit"
+   "note": "Analyst Vatsal Bhuva; call for the 26 Nov session (Moneycontrol Trade Spotlight). SEBI RA no. from a mirror of the SEBI RA list (esi.in). 26 Nov: range ₹5,608–5,700, close ₹5,625 (ICICIdirect, 5paisa); neither target nor stop-loss hit. 27 Nov: range ₹5,610.2–5,700, close ₹5,659.6 (ICICIdirect, Nirmal Bang); neither hit. 30 Nov: range ₹5,507–5,624.9, close ₹5,595 (Equitymaster, NSE and BSE low 5,507): stop-loss ₹5,550 hit"
   },
   {
    "exchange": "NSE",
@@ -629,14 +595,14 @@
    "target": 393,
    "target2": null,
    "stopLoss": 352,
-   "note": "Analyst Vatsal Bhuva; call for the 26 Nov session (Moneycontrol Trade Spotlight). SEBI RA no. from a mirror of the SEBI RA list (esi.in). 26 Nov: range ₹362.50–375.60, close ₹367.70 (INDmoney); neither hit. 27 Nov: range ₹360.8–371.3, close ₹363 (ICICIdirect, INDmoney); neither hit"
+   "note": "Analyst Vatsal Bhuva; call for the 26 Nov session (Moneycontrol Trade Spotlight). SEBI RA no. from a mirror of the SEBI RA list (esi.in). 26 Nov: range ₹362.50–375.60, close ₹367.70 (INDmoney); neither hit. 27 Nov: range ₹360.8–371.3, close ₹363 (ICICIdirect, INDmoney); neither hit. 30 Nov: range ₹363–382, close ₹381.8 (5paisa, Equitymaster); neither hit"
   },
   {
    "exchange": "NSE",
    "side": "BUY",
-   "status": "open",
+   "status": "sl",
    "cmp": null,
-   "exit": null,
+   "exit": 5580,
    "publisher": "LKP Securities Ltd",
    "publisherReg": "INH000001758",
    "sourceUrl": "https://www.tradingview.com/news/moneycontrol:0652b9301094b:0-trade-spotlight-how-should-you-trade-hero-motocorp-interglobe-aviation-eternal-belrise-industries-endurance-technologies-and-others-on-november-26/",
@@ -650,7 +616,7 @@
    "target": 6200,
    "target2": null,
    "stopLoss": 5580,
-   "note": "Analyst Vatsal Bhuva; call for the 26 Nov session (Moneycontrol Trade Spotlight). SEBI RA no. from a mirror of the SEBI RA list (esi.in); entry is the CMP quoted (no buy range given). 26 Nov: range ₹5,727.50–5,828, close ₹5,789 (INDmoney); neither hit. 27 Nov: range ₹5,700–5,848, close ₹5,701 (Nirmal Bang); neither hit"
+   "note": "Analyst Vatsal Bhuva; call for the 26 Nov session (Moneycontrol Trade Spotlight). SEBI RA no. from a mirror of the SEBI RA list (esi.in); entry is the CMP quoted (no buy range given). 26 Nov: range ₹5,727.50–5,828, close ₹5,789 (INDmoney); neither hit. 27 Nov: range ₹5,700–5,848, close ₹5,701 (Nirmal Bang); neither hit. 30 Nov: range ₹5,525–5,739, close ₹5,580 (Equitymaster, NSE 3:15 PM; BSE low 5,525.70): stop-loss ₹5,580 hit"
   },
   {
    "exchange": "NSE",
@@ -671,7 +637,7 @@
    "target": 262,
    "target2": null,
    "stopLoss": 232,
-   "note": "Analyst Sudeep Shah; call for the 26 Nov session (Moneycontrol Trade Spotlight). SEBI RA no. from SBI Securities' research disclaimer. 26 Nov: range ₹236.51–243.80, close ₹241.07 (ICICIdirect, Kotak Neo); neither hit. 27 Nov: range ₹239.68–246.2, close ₹241.04 (Trendlyne, Nirmal Bang); neither hit"
+   "note": "Analyst Sudeep Shah; call for the 26 Nov session (Moneycontrol Trade Spotlight). SEBI RA no. from SBI Securities' research disclaimer. 26 Nov: range ₹236.51–243.80, close ₹241.07 (ICICIdirect, Kotak Neo); neither hit. 27 Nov: range ₹239.68–246.2, close ₹241.04 (Trendlyne, Nirmal Bang); neither hit. 30 Nov: range ₹242–247, close ₹246.08 (5paisa); neither hit"
   },
   {
    "exchange": "NSE",
@@ -713,14 +679,14 @@
    "target": 12800,
    "target2": null,
    "stopLoss": 11180,
-   "note": "Analyst Ajit Mishra, Business Standard 26 Nov 7:52 AM; entry is the last traded price quoted (no buy range given). SEBI RA no. from religareonline.com disclaimer. 26 Nov: range ₹11,590–11,783.50, close ₹11,631 (INDmoney); neither hit. 27 Nov: range ₹11,530–11,725, close ₹11,560 (Nirmal Bang); neither hit"
+   "note": "Analyst Ajit Mishra, Business Standard 26 Nov 7:52 AM; entry is the last traded price quoted (no buy range given). SEBI RA no. from religareonline.com disclaimer. 26 Nov: range ₹11,590–11,783.50, close ₹11,631 (INDmoney); neither hit. 27 Nov: range ₹11,530–11,725, close ₹11,560 (Nirmal Bang); neither hit. 30 Nov: range ₹11,488–12,159, close ₹12,158.5 (5paisa); neither hit"
   },
   {
    "exchange": "NSE",
    "side": "BUY",
-   "status": "open",
+   "status": "sl",
    "cmp": null,
-   "exit": null,
+   "exit": 5530,
    "publisher": "Religare Broking Ltd",
    "publisherReg": "INH100006977",
    "sourceUrl": "https://www.business-standard.com/markets/news/eicher-2-other-stocks-flashing-bullish-signals-on-tech-charts-ajit-mishra-126112600051_1.html",
@@ -734,7 +700,7 @@
    "target": 6170,
    "target2": null,
    "stopLoss": 5530,
-   "note": "Analyst Ajit Mishra, Business Standard 26 Nov 7:52 AM; entry is the last traded price quoted (no buy range given). SEBI RA no. from religareonline.com disclaimer. 26 Nov: range ₹5,727.50–5,828, close ₹5,789 (INDmoney); neither hit. 27 Nov: range ₹5,700–5,848, close ₹5,701 (Nirmal Bang); neither hit"
+   "note": "Analyst Ajit Mishra, Business Standard 26 Nov 7:52 AM; entry is the last traded price quoted (no buy range given). SEBI RA no. from religareonline.com disclaimer. 26 Nov: range ₹5,727.50–5,828, close ₹5,789 (INDmoney); neither hit. 27 Nov: range ₹5,700–5,848, close ₹5,701 (Nirmal Bang); neither hit. 30 Nov: range ₹5,525–5,739, close ₹5,580 (Equitymaster, NSE 3:15 PM; BSE low 5,525.70): stop-loss ₹5,530 hit"
   },
   {
    "exchange": "NSE",
@@ -797,7 +763,7 @@
    "stopLoss": 11300,
    "publisher": "ICICI Securities Ltd",
    "publisherReg": "INH000000990",
-   "note": "Analyst Jay Thakkar; call for the 25 Nov session (Moneycontrol). 25 Nov: range ₹10,580–10,868, close ₹10,868 (ICICIdirect); neither hit. 26 Nov: range ₹10,674–10,865, close ₹10,850 (ICICIdirect); neither hit. 27 Nov: range ₹10,465–10,900, close ₹10,485 (Nirmal Bang, Liquide); neither hit"
+   "note": "Analyst Jay Thakkar; call for the 25 Nov session (Moneycontrol). 25 Nov: range ₹10,580–10,868, close ₹10,868 (ICICIdirect); neither hit. 26 Nov: range ₹10,674–10,865, close ₹10,850 (ICICIdirect); neither hit. 27 Nov: range ₹10,465–10,900, close ₹10,485 (Nirmal Bang, Liquide); neither hit. 30 Nov: range ₹10,227–10,645, close ₹10,355 (Equitymaster, NSE 3:15 PM); neither hit"
   },
   {
    "exchange": "NSE",
@@ -818,7 +784,7 @@
    "stopLoss": 1910,
    "publisher": "Mirae Asset Sharekhan Ltd",
    "publisherReg": "INH000006183",
-   "note": "Analyst Somil Mehta; entry is the CMP quoted (no buy range given). RA no. from a Sharekhan research PDF. 25 Nov: range ₹1,993.50–2,068, last ₹2,003.70 (IIFL); neither hit. 26 Nov: range ₹1,974.10–2,024.80, close ₹1,982.20 (ICICIdirect); neither hit. 27 Nov: range ₹1,949–1,998.8, close ₹1,962.2 (IIFL Nifty Total Market page, 4:14 PM); neither hit"
+   "note": "Analyst Somil Mehta; entry is the CMP quoted (no buy range given). RA no. from a Sharekhan research PDF. 25 Nov: range ₹1,993.50–2,068, last ₹2,003.70 (IIFL); neither hit. 26 Nov: range ₹1,974.10–2,024.80, close ₹1,982.20 (ICICIdirect); neither hit. 27 Nov: range ₹1,949–1,998.8, close ₹1,962.2 (IIFL Nifty Total Market page, 4:14 PM); neither hit. 30 Nov: range ₹1,965–2,009.3, close ₹2,001 (Equitymaster, NSE 3:19 PM); neither hit"
   },
   {
    "exchange": "NSE",
@@ -881,7 +847,7 @@
    "stopLoss": 380,
    "publisher": "Anand Rathi Share and Stock Brokers Ltd",
    "publisherReg": "INH000000834",
-   "note": "Call for 25 Nov (Moneycontrol / Times of India). 25 Nov: range ₹420–434.40, close ₹427.55 (ICICIdirect); neither hit. 26 Nov: range ₹421.05–430.70, close ₹421.70 (ICICIdirect, 5paisa); neither hit. 27 Nov: range ₹413.15–423.45, close ₹414.35 (IIFL Nifty Total Market page, 4:14 PM); neither hit"
+   "note": "Call for 25 Nov (Moneycontrol / Times of India). 25 Nov: range ₹420–434.40, close ₹427.55 (ICICIdirect); neither hit. 26 Nov: range ₹421.05–430.70, close ₹421.70 (ICICIdirect, 5paisa); neither hit. 27 Nov: range ₹413.15–423.45, close ₹414.35 (IIFL Nifty Total Market page, 4:14 PM); neither hit. 30 Nov: range ₹413–423, close ₹420.2 (5paisa); neither hit"
   },
   {
    "exchange": "NSE",
@@ -902,7 +868,7 @@
    "target": 900,
    "target2": 925,
    "stopLoss": 760,
-   "note": "Analyst Osho Krishan, Business Standard 23 Nov 7:58 AM. 23 Nov: range ₹809–830.75, close ₹809 (Bajaj Finserv); neither target nor stop-loss hit. 25 Nov: range ₹815.55–832.50, close ₹826 (ICICIdirect); neither hit. 26 Nov: range ₹815.80–831.80, ₹822 at 3:24 PM (Kotak Neo); neither hit. 27 Nov: range ₹823–835, close ₹832 (IIFL Nifty Total Market page, 4:14 PM); neither hit"
+   "note": "Analyst Osho Krishan, Business Standard 23 Nov 7:58 AM. 23 Nov: range ₹809–830.75, close ₹809 (Bajaj Finserv); neither target nor stop-loss hit. 25 Nov: range ₹815.55–832.50, close ₹826 (ICICIdirect); neither hit. 26 Nov: range ₹815.80–831.80, ₹822 at 3:24 PM (Kotak Neo); neither hit. 27 Nov: range ₹823–835, close ₹832 (IIFL Nifty Total Market page, 4:14 PM); neither hit. 30 Nov: range ₹819.8–839, close ₹839 (Upstox, 5paisa); neither hit"
   },
   {
    "exchange": "NSE",
@@ -923,7 +889,7 @@
    "target": 2000,
    "target2": null,
    "stopLoss": 1810,
-   "note": "Analyst Osho Krishan, Business Standard 23 Nov 7:58 AM. 23 Nov: range ₹1,873.10–1,917, close ₹1,880.10 (ICICIdirect, Bajaj Finserv); neither target nor stop-loss hit. 25 Nov: range ₹1,879.10–1,990, close ₹1,925 (ICICIdirect); target ₹2,000 not reached. 26 Nov: range ₹1,884–1,936.80 to 1:22 PM (INDmoney), close ₹1,885.90 (5paisa); neither hit. 27 Nov: range ₹1,842.3–1,890.1, close ₹1,849 (IIFL Nifty Total Market page, 4:14 PM); neither hit"
+   "note": "Analyst Osho Krishan, Business Standard 23 Nov 7:58 AM. 23 Nov: range ₹1,873.10–1,917, close ₹1,880.10 (ICICIdirect, Bajaj Finserv); neither target nor stop-loss hit. 25 Nov: range ₹1,879.10–1,990, close ₹1,925 (ICICIdirect); target ₹2,000 not reached. 26 Nov: range ₹1,884–1,936.80 to 1:22 PM (INDmoney), close ₹1,885.90 (5paisa); neither hit. 27 Nov: range ₹1,842.3–1,890.1, close ₹1,849 (IIFL Nifty Total Market page, 4:14 PM); neither hit. 30 Nov: range ₹1,853.8–1,885.7, close ₹1,876.7 (Equitymaster, NSE 3:15 PM); neither hit"
   },
   {
    "exchange": "NSE",
@@ -944,7 +910,7 @@
    "target": 1400,
    "target2": 1420,
    "stopLoss": 1240,
-   "note": "Analyst Osho Krishan, Business Standard 23 Nov 7:58 AM. 23 Nov: range ₹1,305–1,330, close ₹1,305.90 (Bajaj Finserv); neither target nor stop-loss hit. 25 Nov: range ₹1,307.30–1,358.50, close ₹1,358.50 (ICICIdirect); neither hit. 26 Nov: range ₹1,320–1,365 (INDmoney), close ₹1,320.30 (5paisa); neither hit. 27 Nov: range ₹1,309–1,327.9, close ₹1,317 (IIFL Nifty Total Market page, 4:14 PM); neither hit"
+   "note": "Analyst Osho Krishan, Business Standard 23 Nov 7:58 AM. 23 Nov: range ₹1,305–1,330, close ₹1,305.90 (Bajaj Finserv); neither target nor stop-loss hit. 25 Nov: range ₹1,307.30–1,358.50, close ₹1,358.50 (ICICIdirect); neither hit. 26 Nov: range ₹1,320–1,365 (INDmoney), close ₹1,320.30 (5paisa); neither hit. 27 Nov: range ₹1,309–1,327.9, close ₹1,317 (IIFL Nifty Total Market page, 4:14 PM); neither hit. 30 Nov: range ₹1,312.1–1,329.8, close ₹1,323.8 (INDmoney); neither hit"
   },
   {
    "exchange": "NSE",
@@ -980,7 +946,7 @@
    "sourceUrl": "https://anandrathi.com/share-market-today/stocks-to-buy-tomorrow",
    "date": "2026-11-20",
    "timeframe": "Positional",
-   "note": "23 Nov: range ₹2,325–2,374, close ₹2,345.30 (ICICIdirect); neither target nor stop-loss hit. 25 Nov: range ₹2,335.30–2,388.10 up to 2:45 PM (Bajaj Finserv); closing range not found; neither hit by then. 26 Nov: range ₹2,317–2,372.90, close ₹2,327.80 (Kotak Neo); neither hit. 27 Nov: range ₹2,327.8–2,375, close ₹2,360.5 (IIFL Nifty Total Market page, 4:14 PM); neither hit",
+   "note": "23 Nov: range ₹2,325–2,374, close ₹2,345.30 (ICICIdirect); neither target nor stop-loss hit. 25 Nov: range ₹2,335.30–2,388.10 up to 2:45 PM (Bajaj Finserv); closing range not found; neither hit by then. 26 Nov: range ₹2,317–2,372.90, close ₹2,327.80 (Kotak Neo); neither hit. 27 Nov: range ₹2,327.8–2,375, close ₹2,360.5 (IIFL Nifty Total Market page, 4:14 PM); neither hit. 30 Nov: range ₹2,349–2,438.2, close ₹2,424.1 (Upstox, Groww); neither hit",
    "id": "2026-11-20-anandrathi-balkrisind",
    "stock": "Balkrishna Industries",
    "symbol": "BALKRISIND",
@@ -1106,7 +1072,7 @@
    "sourceUrl": "https://anandrathi.com/share-market-today/stocks-to-buy-tomorrow",
    "date": "2026-11-19",
    "timeframe": "Positional",
-   "note": "23 Nov: range ₹1,020–1,043.80, close ₹1,020 (Trendlyne); neither target nor stop-loss hit. 24 Nov market holiday. 25 Nov: range ₹1,015.30–1,035.95, close ₹1,027.65 (ICICIdirect); neither hit. 26 Nov: range ₹1,025.50–1,039.50, close ₹1,034.80 (INDmoney); neither hit. 27 Nov: range ₹1,034–1,093.85, close ₹1,077.5 (IIFL, Upstox); neither hit",
+   "note": "23 Nov: range ₹1,020–1,043.80, close ₹1,020 (Trendlyne); neither target nor stop-loss hit. 24 Nov market holiday. 25 Nov: range ₹1,015.30–1,035.95, close ₹1,027.65 (ICICIdirect); neither hit. 26 Nov: range ₹1,025.50–1,039.50, close ₹1,034.80 (INDmoney); neither hit. 27 Nov: range ₹1,034–1,093.85, close ₹1,077.5 (IIFL, Upstox); neither hit. 30 Nov: range ₹1,084.6–1,129, close ₹1,119.55 (Upstox); neither hit",
    "id": "2026-11-19-anandrathi-bdl",
    "stock": "Bharat Dynamics",
    "symbol": "BDL",
@@ -1332,7 +1298,7 @@
    "exit": null,
    "target2": 366,
    "buyRange": "304–315",
-   "note": "Stop-loss on closing basis. 25 Nov close ₹309.95 (ICICIdirect). 26 Nov close ₹307.65 (ICICIdirect). 27 Nov: range ₹304.85–309.35, close ₹308.55 (IIFL Nifty Total Market page, 4:14 PM); neither hit",
+   "note": "Stop-loss on closing basis. 25 Nov close ₹309.95 (ICICIdirect). 26 Nov close ₹307.65 (ICICIdirect). 27 Nov: range ₹304.85–309.35, close ₹308.55 (IIFL Nifty Total Market page, 4:14 PM); neither hit. 30 Nov: range ₹301.55–312.5, close ₹311.5 (ICICIdirect); neither hit",
    "publisher": "HDFC Securities Ltd",
    "publisherReg": "INH000002475",
    "sourceUrl": "https://hdfcsky.com/sky-learn/diwali-trading/diwali-technical-stock-picks-2026",
@@ -1353,7 +1319,7 @@
    "exit": null,
    "target2": 1686,
    "buyRange": "1,405–1,440",
-   "note": "Stop-loss on closing basis. 23 Nov close ₹1,364.30 (ICICIdirect). 25 Nov close ₹1,380 (ICICIdirect). 26 Nov close ₹1,468.60 (5paisa, Angel One). 27 Nov: range ₹1,420–1,464.8, close ₹1,424.1 (IIFL Nifty Total Market page, 4:14 PM); neither hit",
+   "note": "Stop-loss on closing basis. 23 Nov close ₹1,364.30 (ICICIdirect). 25 Nov close ₹1,380 (ICICIdirect). 26 Nov close ₹1,468.60 (5paisa, Angel One). 27 Nov: range ₹1,420–1,464.8, close ₹1,424.1 (IIFL Nifty Total Market page, 4:14 PM); neither hit. 30 Nov: range ₹1,408.1–1,450.7, close ₹1,434.8 (ICICIdirect); neither hit",
    "publisher": "HDFC Securities Ltd",
    "publisherReg": "INH000002475",
    "sourceUrl": "https://hdfcsky.com/sky-learn/diwali-trading/diwali-technical-stock-picks-2026",
@@ -1395,7 +1361,7 @@
    "exit": null,
    "target2": 1600,
    "buyRange": "1,340–1,383",
-   "note": "Stop-loss on closing basis. 23 Nov close ₹1,311.90 (ICICIdirect). 25 Nov close ₹1,302.50 (ICICIdirect). 26 Nov close ₹1,303 (INDmoney). 27 Nov: range ₹1,308.6–1,329.5, close ₹1,321.2 (IIFL Nifty Total Market page, 4:14 PM); neither hit",
+   "note": "Stop-loss on closing basis. 23 Nov close ₹1,311.90 (ICICIdirect). 25 Nov close ₹1,302.50 (ICICIdirect). 26 Nov close ₹1,303 (INDmoney). 27 Nov: range ₹1,308.6–1,329.5, close ₹1,321.2 (IIFL Nifty Total Market page, 4:14 PM); neither hit. 30 Nov: range ₹1,317–1,334.7, close ₹1,332.4 (ICICIdirect); neither hit",
    "publisher": "HDFC Securities Ltd",
    "publisherReg": "INH000002475",
    "sourceUrl": "https://hdfcsky.com/sky-learn/diwali-trading/diwali-technical-stock-picks-2026",
@@ -1416,7 +1382,7 @@
    "exit": null,
    "target2": 330,
    "buyRange": "256–265",
-   "note": "Stop-loss on closing basis. 25 Nov close ₹252.91 (ICICIdirect). 26 Nov close ₹255.19 (ICICIdirect). 27 Nov: range ₹254.05–262.89, close not found (Dhan, 3:29 PM); neither hit",
+   "note": "Stop-loss on closing basis. 25 Nov close ₹252.91 (ICICIdirect). 26 Nov close ₹255.19 (ICICIdirect). 27 Nov: range ₹254.05–262.89, close not found (Dhan, 3:29 PM); neither hit. 30 Nov: range ₹234.13–256.35, close ₹241.09 (ICICIdirect); neither hit",
    "publisher": "HDFC Securities Ltd",
    "publisherReg": "INH000002475",
    "sourceUrl": "https://hdfcsky.com/sky-learn/diwali-trading/diwali-technical-stock-picks-2026",
@@ -1437,7 +1403,7 @@
    "exit": null,
    "target2": 666,
    "buyRange": "533–548",
-   "note": "Stop-loss on closing basis. 25 Nov close ₹533 (ICICIdirect). 26 Nov close ₹554.50 (ICICIdirect). 27 Nov: range ₹536.2–554.75, close ₹537.8 (IIFL Nifty Total Market page, 4:14 PM); neither hit",
+   "note": "Stop-loss on closing basis. 25 Nov close ₹533 (ICICIdirect). 26 Nov close ₹554.50 (ICICIdirect). 27 Nov: range ₹536.2–554.75, close ₹537.8 (IIFL Nifty Total Market page, 4:14 PM); neither hit. 30 Nov: range ₹520.1–540.7, close ₹523.05 (ICICIdirect); neither hit",
    "publisher": "HDFC Securities Ltd",
    "publisherReg": "INH000002475",
    "sourceUrl": "https://hdfcsky.com/sky-learn/diwali-trading/diwali-technical-stock-picks-2026",
@@ -1463,7 +1429,7 @@
    "sourceUrl": "https://www.businesstoday.in/markets/stocks/story/ril-shares-at-six-month-high-up-20-from-52-week-low-heres-what-analysts-say-568782-2026-11-20",
    "date": "2026-11-22",
    "timeframe": "Not stated",
-   "note": "Analyst Virat Jagad. Entry 'near current levels' (₹1,375 on 20 Nov per the article); target about ₹1,474.50; stop-loss ₹1,290.80. SEBI RA no. from Bonanza's research disclaimer (bigul.co). 23 Nov: range ₹1,346.90–1,390, close ₹1,351 (ICICIdirect); neither target nor stop-loss hit. 25 Nov: range ₹1,357–1,394.20, close ₹1,373.90 (ICICIdirect); neither hit. 26 Nov: range ₹1,361.80–1,401.70, close ₹1,396.90 (INDmoney, Multibagg); neither hit. 27 Nov: range ₹1,373.1–1,398, close ₹1,382.6 (IIFL, Upstox); neither hit",
+   "note": "Analyst Virat Jagad. Entry 'near current levels' (₹1,375 on 20 Nov per the article); target about ₹1,474.50; stop-loss ₹1,290.80. SEBI RA no. from Bonanza's research disclaimer (bigul.co). 23 Nov: range ₹1,346.90–1,390, close ₹1,351 (ICICIdirect); neither target nor stop-loss hit. 25 Nov: range ₹1,357–1,394.20, close ₹1,373.90 (ICICIdirect); neither hit. 26 Nov: range ₹1,361.80–1,401.70, close ₹1,396.90 (INDmoney, Multibagg); neither hit. 27 Nov: range ₹1,373.1–1,398, close ₹1,382.6 (IIFL, Upstox); neither hit. 30 Nov: range ₹1,373.7–1,391, close ₹1,383.4 (ICICIdirect); neither hit",
    "id": "2026-11-22-bonanza-reliance",
    "stock": "Reliance Industries",
    "symbol": "RELIANCE",
@@ -1490,7 +1456,7 @@
    "entry": 162.7,
    "target": 180,
    "stopLoss": 154,
-   "note": "Business Today, 25 Nov 9:28 AM; no analyst named; entry is the CMP quoted ('around Rs 162.70'). SEBI RA no. from a mirror of the SEBI RA list (esi.in). 25 Nov: range ₹161.02–167.50, close ₹166.26 (ICICIdirect, Nirmal Bang); neither hit. 26 Nov: range ₹164.51–168.60, close ₹164.61 (ICICIdirect); neither hit. 27 Nov: range ₹160.96–165.5, close ₹161.5 (IIFL Nifty Total Market page, 4:14 PM); neither hit"
+   "note": "Business Today, 25 Nov 9:28 AM; no analyst named; entry is the CMP quoted ('around Rs 162.70'). SEBI RA no. from a mirror of the SEBI RA list (esi.in). 25 Nov: range ₹161.02–167.50, close ₹166.26 (ICICIdirect, Nirmal Bang); neither hit. 26 Nov: range ₹164.51–168.60, close ₹164.61 (ICICIdirect); neither hit. 27 Nov: range ₹160.96–165.5, close ₹161.5 (IIFL Nifty Total Market page, 4:14 PM); neither hit. 30 Nov: range ₹162.03–172.93, close ₹172.93 (Upstox, Kotak Neo); neither hit"
   },
   {
    "exchange": "NSE",
@@ -1511,7 +1477,7 @@
    "publisher": "Samco Securities Ltd",
    "publisherReg": "INH000005847",
    "sourceUrl": "https://www.tradingview.com/news/moneycontrol:9318059e1094b:0-trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27/",
-   "note": "Moneycontrol Trade Spotlight for trading on 27 Nov (read on TradingView mirror; publication time not shown). Analyst Om Mehra; entry is the CMP quoted. SEBI RA no. from a mirror of the SEBI RA list (esi.in).. 27 Nov: range ₹1,830.2–1,856.4, close ₹1,856 (IIFL Nifty Total Market page, 4:14 PM); neither hit"
+   "note": "Moneycontrol Trade Spotlight for trading on 27 Nov (read on TradingView mirror; publication time not shown). Analyst Om Mehra; entry is the CMP quoted. SEBI RA no. from a mirror of the SEBI RA list (esi.in).. 27 Nov: range ₹1,830.2–1,856.4, close ₹1,856 (IIFL Nifty Total Market page, 4:14 PM); neither hit. 30 Nov: range ₹1,856.7–1,887, close ₹1,887 (Dhan, last at 3:29 PM); neither hit"
   },
   {
    "exchange": "NSE",
@@ -1532,7 +1498,7 @@
    "publisher": "Samco Securities Ltd",
    "publisherReg": "INH000005847",
    "sourceUrl": "https://www.tradingview.com/news/moneycontrol:9318059e1094b:0-trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27/",
-   "note": "Moneycontrol Trade Spotlight for trading on 27 Nov (read on TradingView mirror; publication time not shown). Analyst Om Mehra; entry is the CMP quoted. SEBI RA no. from a mirror of the SEBI RA list (esi.in).. 27 Nov: range ₹180–185.25, close ₹180 (IIFL Nifty Total Market page, 4:14 PM); neither hit"
+   "note": "Moneycontrol Trade Spotlight for trading on 27 Nov (read on TradingView mirror; publication time not shown). Analyst Om Mehra; entry is the CMP quoted. SEBI RA no. from a mirror of the SEBI RA list (esi.in).. 27 Nov: range ₹180–185.25, close ₹180 (IIFL Nifty Total Market page, 4:14 PM); neither hit. 30 Nov: range ₹178.54–185.3, close ₹178.54 (ICICIdirect); neither hit"
   },
   {
    "exchange": "NSE",
@@ -1574,7 +1540,7 @@
    "publisher": "Choice Equity Broking Pvt Ltd (Choice Broking)",
    "publisherReg": "INH000000222",
    "sourceUrl": "https://www.tradingview.com/news/moneycontrol:9318059e1094b:0-trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27/",
-   "note": "Moneycontrol Trade Spotlight for trading on 27 Nov (read on TradingView mirror; publication time not shown). Analyst Hitesh Tailor; entry is the CMP quoted.. 27 Nov: range ₹1,241.2–1,298.7, close ₹1,251.8 (IIFL Nifty Total Market page, 4:14 PM); neither hit"
+   "note": "Moneycontrol Trade Spotlight for trading on 27 Nov (read on TradingView mirror; publication time not shown). Analyst Hitesh Tailor; entry is the CMP quoted.. 27 Nov: range ₹1,241.2–1,298.7, close ₹1,251.8 (IIFL Nifty Total Market page, 4:14 PM); neither hit. 30 Nov: range ₹1,259.7–1,308, close ₹1,291.8 (INDmoney); neither hit"
   },
   {
    "exchange": "NSE",
@@ -1595,7 +1561,7 @@
    "publisher": "Choice Equity Broking Pvt Ltd (Choice Broking)",
    "publisherReg": "INH000000222",
    "sourceUrl": "https://www.tradingview.com/news/moneycontrol:9318059e1094b:0-trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27/",
-   "note": "Moneycontrol Trade Spotlight for trading on 27 Nov (read on TradingView mirror; publication time not shown). Analyst Hitesh Tailor; entry is the CMP quoted.. 27 Nov: range ₹2,563.1–2,629.9, close ₹2,572.5 (IIFL Nifty Total Market page, 4:14 PM); neither hit"
+   "note": "Moneycontrol Trade Spotlight for trading on 27 Nov (read on TradingView mirror; publication time not shown). Analyst Hitesh Tailor; entry is the CMP quoted.. 27 Nov: range ₹2,563.1–2,629.9, close ₹2,572.5 (IIFL Nifty Total Market page, 4:14 PM); neither hit. 30 Nov: range ₹2,539.4–2,627.5, close ₹2,600.2 (ICICIdirect); neither hit"
   },
   {
    "exchange": "NSE",
@@ -1616,7 +1582,7 @@
    "publisher": "Choice Equity Broking Pvt Ltd (Choice Broking)",
    "publisherReg": "INH000000222",
    "sourceUrl": "https://www.tradingview.com/news/moneycontrol:9318059e1094b:0-trade-spotlight-how-should-you-trade-tcs-sportking-india-lodha-developers-torrent-pharma-sbi-life-insurance-and-others-on-november-27/",
-   "note": "Moneycontrol Trade Spotlight for trading on 27 Nov (read on TradingView mirror; publication time not shown). Analyst Hitesh Tailor; entry is the CMP quoted.. 27 Nov: range ₹5,005–5,055, close ₹5,034 (IIFL Nifty Total Market page, 4:14 PM); neither hit"
+   "note": "Moneycontrol Trade Spotlight for trading on 27 Nov (read on TradingView mirror; publication time not shown). Analyst Hitesh Tailor; entry is the CMP quoted.. 27 Nov: range ₹5,005–5,055, close ₹5,034 (IIFL Nifty Total Market page, 4:14 PM); neither hit. 30 Nov: range ₹4,935.3–5,176.6, close ₹5,176.6 (Upstox, INDmoney); neither hit"
   },
   {
    "exchange": "NSE",
@@ -1637,7 +1603,7 @@
    "publisher": "Anand Rathi Share and Stock Brokers Ltd",
    "publisherReg": "INH000000834",
    "sourceUrl": "https://anandrathi.com/share-market-today/stocks-to-buy-today",
-   "note": "Anand Rathi 'stocks to buy today' page titled 27 Nov, last updated 26 Nov 12:53 PM; no analyst named. SEBI RA no. from the disclaimer on the same page.. 27 Nov: range ₹577.5–589.1, close ₹580.9 (IIFL Nifty Total Market page, 4:14 PM); neither hit"
+   "note": "Anand Rathi 'stocks to buy today' page titled 27 Nov, last updated 26 Nov 12:53 PM; no analyst named. SEBI RA no. from the disclaimer on the same page.. 27 Nov: range ₹577.5–589.1, close ₹580.9 (IIFL Nifty Total Market page, 4:14 PM); neither hit. 30 Nov: range ₹578.25–597.65, close ₹590.75 (ICICIdirect); neither hit"
   },
   {
    "exchange": "NSE",
@@ -1658,7 +1624,7 @@
    "buyRange": "",
    "target": 1450,
    "stopLoss": 1339,
-   "note": "Analyst Pabitro Mukherjee, 'Top stocks for the week' (Economic Times, 30 Nov; read on a republished copy at thefifthskill.com). Entry is the current price quoted. SEBI RA no. from bajajbroking.in/disclaimer."
+   "note": "Analyst Pabitro Mukherjee, 'Top stocks for the week' (Economic Times, 30 Nov; read on a republished copy at thefifthskill.com). Entry is the current price quoted. SEBI RA no. from bajajbroking.in/disclaimer. 30 Nov: range ₹1,373.7–1,391, close ₹1,383.4 (ICICIdirect); neither hit"
   },
   {
    "exchange": "NSE",
@@ -1679,7 +1645,7 @@
    "buyRange": "",
    "target": 1150,
    "stopLoss": 998,
-   "note": "Analyst Pabitro Mukherjee, 'Top stocks for the week' (Economic Times, 30 Nov; read on a republished copy at thefifthskill.com). Entry is the current price quoted. SEBI RA no. from bajajbroking.in/disclaimer."
+   "note": "Analyst Pabitro Mukherjee, 'Top stocks for the week' (Economic Times, 30 Nov; read on a republished copy at thefifthskill.com). Entry is the current price quoted. SEBI RA no. from bajajbroking.in/disclaimer. 30 Nov: range ₹1,062–1,096.95, close ₹1,092.6 (ICICIdirect); neither hit"
   },
   {
    "exchange": "NSE",
@@ -1700,7 +1666,7 @@
    "buyRange": "300–308",
    "target": 355,
    "stopLoss": 287,
-   "note": "Analyst Vatsal Bhuva, 'Top stocks for the week' (Economic Times, 30 Nov; read on a republished copy at thefifthskill.com). SEBI RA no. as verified earlier from a mirror of the SEBI RA list (esi.in)."
+   "note": "Analyst Vatsal Bhuva, 'Top stocks for the week' (Economic Times, 30 Nov; read on a republished copy at thefifthskill.com). SEBI RA no. as verified earlier from a mirror of the SEBI RA list (esi.in). 30 Nov: range ₹304.1–310.9, close ₹310.55 (ICICIdirect, Trendlyne); neither hit"
   },
   {
    "exchange": "NSE",
@@ -1721,7 +1687,70 @@
    "buyRange": "2,030–2,075",
    "target": 2350,
    "stopLoss": 1930,
-   "note": "Analyst Vatsal Bhuva, 'Top stocks for the week' (Economic Times, 30 Nov; read on a republished copy at thefifthskill.com). SEBI RA no. as verified earlier from a mirror of the SEBI RA list (esi.in)."
+   "note": "Analyst Vatsal Bhuva, 'Top stocks for the week' (Economic Times, 30 Nov; read on a republished copy at thefifthskill.com). SEBI RA no. as verified earlier from a mirror of the SEBI RA list (esi.in). 30 Nov: range ₹1,982–2,099.9, close ₹2,099.9 (ICICIdirect); neither hit"
+  },
+  {
+   "exchange": "NSE",
+   "side": "BUY",
+   "status": "open",
+   "cmp": null,
+   "exit": null,
+   "publisher": "Angel One Ltd",
+   "publisherReg": "INH000000164",
+   "sourceUrl": "https://www.business-standard.com/markets/news/angel-one-sees-nifty-hurdle-at-26-000-bullish-on-360-one-affle-zen-tech-126113000081_1.html",
+   "date": "2026-11-30",
+   "timeframe": "Not stated",
+   "id": "2026-11-30-angelone-360one",
+   "stock": "360 ONE WAM",
+   "symbol": "360ONE",
+   "entry": 1230,
+   "buyRange": "1,225–1,230",
+   "target": 1385,
+   "target2": 1390,
+   "stopLoss": 1158,
+   "note": "Analyst Hitesh Rathi (Angel One); Business Standard, 30 Nov 7:41 AM IST. Target range ₹1,385–1,390. SEBI RA no. from angelone.in/research-disclaimer. 30 Nov: range ₹1,232.05–1,250, close ₹1,250 (Upstox); neither hit"
+  },
+  {
+   "exchange": "NSE",
+   "side": "BUY",
+   "status": "open",
+   "cmp": null,
+   "exit": null,
+   "publisher": "Angel One Ltd",
+   "publisherReg": "INH000000164",
+   "sourceUrl": "https://www.business-standard.com/markets/news/angel-one-sees-nifty-hurdle-at-26-000-bullish-on-360-one-affle-zen-tech-126113000081_1.html",
+   "date": "2026-11-30",
+   "timeframe": "Not stated",
+   "id": "2026-11-30-angelone-affle",
+   "stock": "Affle 3i",
+   "symbol": "AFFLE",
+   "entry": 1644,
+   "buyRange": "1,640–1,644",
+   "target": 1780,
+   "target2": 1800,
+   "stopLoss": 1561,
+   "note": "Analyst Hitesh Rathi (Angel One); Business Standard, 30 Nov 7:41 AM IST. Target range ₹1,780–1,800. SEBI RA no. from angelone.in/research-disclaimer. 30 Nov: range ₹1,635.5–1,716.7, close ₹1,647.3 (Upstox); neither hit"
+  },
+  {
+   "exchange": "NSE",
+   "side": "BUY",
+   "status": "open",
+   "cmp": null,
+   "exit": null,
+   "publisher": "Angel One Ltd",
+   "publisherReg": "INH000000164",
+   "sourceUrl": "https://www.business-standard.com/markets/news/angel-one-sees-nifty-hurdle-at-26-000-bullish-on-360-one-affle-zen-tech-126113000081_1.html",
+   "date": "2026-11-30",
+   "timeframe": "Not stated",
+   "id": "2026-11-30-angelone-zentec",
+   "stock": "Zen Technologies",
+   "symbol": "ZENTEC",
+   "entry": 1793,
+   "buyRange": "1,790–1,793",
+   "target": 2050,
+   "target2": 2060,
+   "stopLoss": 1670,
+   "note": "Analyst Hitesh Rathi (Angel One); Business Standard, 30 Nov 7:41 AM IST. Target range ₹2,050–2,060. SEBI RA no. from angelone.in/research-disclaimer. 30 Nov: range ₹1,794.2–1,829.9, close ₹1,801.1 (Upstox); neither hit"
   }
  ]
 }
