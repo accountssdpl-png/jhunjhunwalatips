@@ -2,6 +2,15 @@
  "videos": [
   {
    "date": "2026-11-30",
+   "slot": "tips",
+   "title": "आज के 2 रिसर्च कॉल्स · 30 नवंबर 2026",
+   "summary": "Two open research calls from Bajaj Financial Securities Ltd (Bajaj Broking, SEBI RA INH000010043), 30 Nov: buy Reliance Industries and Jyoti CNC Automation, with entry, target and stop-loss.",
+   "file": "/videos/2026-11-30-tips.mp4",
+   "poster": "/videos/2026-11-30-tips.jpg",
+   "seconds": 48
+  },
+  {
+   "date": "2026-11-30",
    "slot": "morning",
    "title": "सुबह की मार्केट खबर · सोमवार, 30 नवंबर 2026",
    "summary": "GIFT Nifty at 25,884 hints at a gap-up open after Nifty fell 1.07% to 25,607 on Friday, with Wall Street and Asia rallying; FIIs bought ₹1,634 cr, Q2 GDP data due today and the RBI policy on 4 Dec, plus stocks in news, Nifty and Bank Nifty levels and the week's events.",
