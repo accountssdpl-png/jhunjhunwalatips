@@ -2,6 +2,15 @@
  "videos": [
   {
    "date": "2026-12-01",
+   "slot": "tips",
+   "title": "आज के 2 रिसर्च कॉल्स · 1 दिसंबर 2026",
+   "summary": "Two open research calls from Bajaj Financial Securities Ltd (Bajaj Broking, SEBI RA INH000010043), 30 Nov: buy Reliance Industries and Jyoti CNC Automation, with entry, target and stop-loss.",
+   "file": "/videos/2026-12-01-tips.mp4",
+   "poster": "/videos/2026-12-01-tips.jpg",
+   "seconds": 50
+  },
+  {
+   "date": "2026-12-01",
    "slot": "morning",
    "title": "सुबह की मार्केट खबर · मंगलवार, 1 दिसंबर 2026",
    "summary": "GIFT Nifty points to a slightly softer start after Monday's 2.1% jump to 26,150.55; FIIs bought ₹6,305 cr, Wall Street closed higher led by Nasdaq (+1.45%), and the RBI policy decision is due Friday.",
