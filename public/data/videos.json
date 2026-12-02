@@ -2,6 +2,15 @@
  "videos": [
   {
    "date": "2026-12-02",
+   "slot": "tips",
+   "title": "आज के 2 रिसर्च कॉल्स · 2 दिसंबर 2026",
+   "summary": "Two open research calls from Sharekhan Ltd (Mirae Asset Sharekhan, SEBI RA INH000006183), 1 Dec: buy HCL Technologies and Petronet LNG, with buy range, target and stop-loss.",
+   "file": "/videos/2026-12-02-tips.mp4",
+   "poster": "/videos/2026-12-02-tips.jpg",
+   "seconds": 50
+  },
+  {
+   "date": "2026-12-02",
    "slot": "morning",
    "title": "सुबह की मार्केट खबर · बुधवार, 2 दिसंबर 2026",
    "summary": "GIFT Nifty at 25,887.5 points to a flat-to-weak start after Tuesday's 0.98% fall, while Wall Street's chip rally lifts Asia and the RBI policy meeting begins (decision Friday).",
@@ -260,15 +269,6 @@
    "file": "/videos/2026-11-17-morning.mp4",
    "poster": "/videos/2026-11-17-morning.jpg",
    "seconds": 253
-  },
-  {
-   "date": "2026-11-16",
-   "slot": "evening",
-   "title": "शाम की मार्केट खबर · सोमवार, 16 नवंबर 2026",
-   "summary": "Sensex +512 and Nifty at 25,291 on FMCG and bank buying while mid and small caps fell; sector moves, top gainers and losers, record FII buying, weak Asia, results news, gold and silver, and tomorrow's events.",
-   "file": "/videos/2026-11-16-evening.mp4",
-   "poster": "/videos/2026-11-16-evening.jpg",
-   "seconds": 267
   }
  ]
 }
