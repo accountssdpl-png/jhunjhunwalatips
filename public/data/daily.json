@@ -1,16 +1,24 @@
 {
- "updatedAt": "2026-12-01T18:05:00+05:30",
+ "updatedAt": "2026-12-02T07:45:00+05:30",
  "brief": {
-  "date": "Tuesday, 1 December 2026",
-  "asOf": "Closing levels: Tuesday 1 Dec 2026 (NSE/BSE close, 3:30 PM IST; HDFC Sky, Marketcalls, Upstox, Kotak Neo, Business Today) · India VIX: sources differ (15.75–15.88) · FII/DII provisional figures for 1 Dec not yet published in the sources read by ~6 PM IST (latest: 30 Nov) · Asia: Tue 1 Dec close (AP via BNN Bloomberg, TradingKey, piqmarkets, Longbridge) · Europe and US futures: 4:35 PM IST (AP via BNN Bloomberg)",
+  "date": "Wednesday, 2 December 2026",
+  "asOf": "Index levels: Tuesday 1 Dec close (Moneycontrol, HDFC Sky, SAMCO, Marketcalls) · GIFT Nifty: 6:32 AM IST, 2 Dec (Mint via Matrix News) · US: Tue 1 Dec close (Motley Fool, TradingKey) · Asia: Wed 2 Dec early trade for Japan/Korea (TradingKey) and Australia (investingLive); Hong Kong, China, Taiwan: Tue 1 Dec close · FII/DII: 1 Dec provisional (AIR News)",
   "indices": [
+   {
+    "name": "GIFT NIFTY",
+    "val": 25887.5,
+    "chg": -5.75,
+    "pct": -0.02,
+    "gift": true,
+    "note": "25,887.50 at 6:32 AM IST; change shown is versus Nifty's 25,893.25 Tuesday close. Mint reports it 203.4 points below the Nifty futures' previous close and expects a lower open (Matrix News)."
+   },
    {
     "name": "NIFTY 50",
     "sym": "NSEI.INDX",
     "val": 25893.25,
     "chg": -257.3,
     "pct": -0.98,
-    "note": "Opened 26,032.95; range 25,864.35–26,077.15; 1.82% below the 26,373.20 record (Marketcalls, HDFC Sky)"
+    "note": "Tuesday close; range 25,864.35–26,077.15 (Moneycontrol, SAMCO via Chanakya)"
    },
    {
     "name": "SENSEX",
@@ -18,7 +26,7 @@
     "val": 84483.08,
     "chg": -537.94,
     "pct": -0.63,
-    "note": "Intraday low 84,231.87 (Upstox, HDFC Sky)"
+    "note": "Tuesday close (Moneycontrol, HDFC Sky)"
    },
    {
     "name": "NIFTY BANK",
@@ -26,72 +34,79 @@
     "val": 64168.05,
     "chg": -619.1,
     "pct": -0.96,
-    "note": "HDFC Sky, Marketcalls, Kotak Neo"
+    "note": "Tuesday close (SAMCO via Chanakya, CNBC-TV18, HDFC Sky)"
    },
    {
     "name": "INDIA VIX",
     "val": 15.88,
     "chg": null,
     "pct": -1.71,
-    "note": "HDFC Sky, Upstox; Marketcalls has 15.77 (−2.41%)"
+    "note": "Tuesday close (HDFC Sky); SAMCO and Marketcalls have 15.77 (−2.4%)"
    }
   ],
-  "whyLbl": "Why the market fell on Tuesday",
+  "whyLbl": "What matters for Wednesday's open",
   "why": [
    {
-    "b": "Nifty −0.98%",
-    "t": "Nifty fell 257 points to 25,893.25 and Sensex 538 points to 84,483.08 as investors booked profits after Monday's 2% rally (HDFC Sky, Business Today)."
+    "b": "GIFT 25,887",
+    "t": "GIFT Nifty was at 25,887.50 at 6:32 AM, about level with Nifty's 25,893 close; Mint expects Sensex and Nifty to open lower after Tuesday's losses (Matrix News)."
    },
    {
-    "b": "Auto −1.96%",
-    "t": "November auto sales disappointed: Bajaj Auto 4,54,935 units, flat YoY against ~5.1 lakh expected; M&M +14% but below estimates; Maruti +2.8%. Bajaj Auto (−3%) was the top Nifty loser (Marketcalls, Upstox)."
+    "b": "Nasdaq +1.31%",
+    "t": "Wall Street rose on Tuesday on a rebound in AI and chip stocks: Dow +0.22% to 50,935.33, S&P 500 +0.81% to 7,404.20, Nasdaq +1.31% to 24,800.05 (Motley Fool, TradingKey)."
    },
    {
-    "b": "Brent $91.67",
-    "t": "Crude rose 1.36% on attacks around the Strait of Hormuz / West Asia, weighing on sentiment (HDFC Sky, Kotak Neo)."
+    "b": "KOSPI +2.07%",
+    "t": "Asia started strong: KOSPI up 2.07% to 5,393.72 and Nikkei up 1.85% to 61,471.85 in early trade, led by SK Hynix (+5%) and Samsung (+3.1%) (TradingKey)."
+   },
+   {
+    "b": "FII +₹604 cr",
+    "t": "FIIs bought a net ₹604.06 crore on Tuesday and DIIs sold ₹119.36 crore (AIR News)."
    },
    {
     "b": "RBI on Fri",
-    "t": "Caution before Friday's RBI decision: a 25 bp hike to 5.75% is widely expected, with some talk of 50 bp (HDFC Sky, Trendlyne, Marketcalls)."
+    "t": "The RBI policy meeting began today; the decision is due Friday 4 Dec. Motilal Oswal's Siddhartha Khemka says markets largely expect a 25 bp hike (CNBC-TV18)."
    },
    {
-    "b": "PMI 55.7",
-    "t": "Good data did not lift the market: manufacturing PMI rose to a nine-month high of 55.7 and GST collections rose 27.2% to ₹2.16 lakh crore (Trendlyne, Kotak Neo)."
-   },
-   {
-    "b": "Smallcap +0.79%",
-    "t": "Broader market held up: Smallcap 100 +0.79%, Midcap 100 −0.40%; India Defence index +2.10% (Marketcalls, Upstox)."
+    "b": "Yield >5%",
+    "t": "US 10-year yields are back above 5% and USD/JPY crossed 160 after strong US labour data; the rupee closed 20 paise weaker at 92.50 on Tuesday (investingLive, Moneycontrol)."
    }
   ],
-  "asiaLbl": "Global cues: Asia close and Europe around India close, Tue 1 Dec",
+  "asiaLbl": "Global cues: US close Tue 1 Dec; Asia Wednesday early trade",
   "asia": [
    {
     "n": "Nikkei 225",
     "c": "🇯🇵 Japan",
-    "v": "60,355.85",
-    "p": 0.47,
-    "mon": "Tue close (TradingKey, AP)"
+    "v": "61,471.85",
+    "p": 1.85,
+    "mon": "Wed early trade (TradingKey)"
    },
    {
     "n": "KOSPI",
     "c": "🇰🇷 South Korea",
-    "v": "5,284.58",
-    "p": 1.21,
-    "mon": "Tue close (piqmarkets)"
+    "v": "5,393.72",
+    "p": 2.07,
+    "mon": "Wed early trade (TradingKey)"
+   },
+   {
+    "n": "ASX 200",
+    "c": "🇦🇺 Australia",
+    "v": "—",
+    "p": 0.6,
+    "mon": "Wed early trade (investingLive); level not given"
    },
    {
     "n": "Hang Seng",
     "c": "🇭🇰 Hong Kong",
     "v": "22,800.89",
     "p": -0.44,
-    "mon": "Tue close (Longbridge, AP)"
+    "mon": "Tue close (Longbridge); Wed not yet found"
    },
    {
     "n": "Shanghai",
     "c": "🇨🇳 China",
     "v": "3,653.22",
     "p": -0.6,
-    "mon": "Tue close (AP)"
+    "mon": "Tue close (AP); Wed not yet found"
    },
    {
     "n": "Taiwan",
@@ -101,42 +116,28 @@
     "mon": "Tue close (AP); level not found"
    },
    {
-    "n": "ASX 200",
-    "c": "🇦🇺 Australia",
-    "v": "8,998.20",
-    "p": 0.8,
-    "mon": "Tue close (AP, ABC)"
-   },
-   {
-    "n": "DAX",
-    "c": "🇩🇪 Germany",
-    "v": "25,522.32",
-    "p": 0.6,
-    "mon": "4:35 PM IST (AP)"
-   },
-   {
-    "n": "FTSE 100",
-    "c": "🇬🇧 UK",
-    "v": "10,744.17",
-    "p": 0.5,
-    "mon": "4:35 PM IST (AP)"
-   },
-   {
-    "n": "CAC 40",
-    "c": "🇫🇷 France",
-    "v": "8,173.38",
-    "p": 0.3,
-    "mon": "4:35 PM IST (AP)"
-   },
-   {
-    "n": "S&P 500 futures",
+    "n": "Dow Jones",
     "c": "🇺🇸 US",
-    "v": "—",
-    "p": 0.3,
-    "mon": "4:35 PM IST (AP); Dow futures +0.2%"
+    "v": "50,935.33",
+    "p": 0.22,
+    "mon": "Tue close (Motley Fool)"
+   },
+   {
+    "n": "S&P 500",
+    "c": "🇺🇸 US",
+    "v": "7,404.20",
+    "p": 0.81,
+    "mon": "Tue close (TradingKey); futures flat Wed (investingLive)"
+   },
+   {
+    "n": "Nasdaq",
+    "c": "🇺🇸 US",
+    "v": "24,800.05",
+    "p": 1.31,
+    "mon": "Tue close (Motley Fool)"
    }
   ],
-  "weekLbl": "Index and sector moves today, Tuesday 1 December",
+  "weekLbl": "Index and sector moves in the last session, Tuesday 1 December",
   "week": [
    {
     "g": "Benchmarks"
@@ -226,10 +227,6 @@
   ],
   "fii": [
    {
-    "d": "20 Nov",
-    "v": 10308
-   },
-   {
     "d": "23 Nov",
     "v": 5673
    },
@@ -248,17 +245,21 @@
    {
     "d": "30 Nov",
     "v": 6305
+   },
+   {
+    "d": "1 Dec",
+    "v": 604
    }
   ],
   "totals": [
    [
-    "FII net, 30 Nov",
-    "+₹6,305 cr",
+    "FII net, 1 Dec",
+    "+₹604 cr",
     "pos"
    ],
    [
-    "DII net, 30 Nov",
-    "−₹2,306 cr",
+    "DII net, 1 Dec",
+    "−₹119 cr",
     "neg"
    ],
    [
@@ -274,138 +275,165 @@
   ],
   "news": [
    {
-    "c": "Bajaj Auto",
-    "t": "November sales 4,54,935 units, flat YoY vs ~5.1 lakh expected; top Nifty loser at ₹10,234 (Marketcalls, Upstox)",
-    "p": -3.0
-   },
-   {
-    "c": "M&M",
-    "t": "November sales 1,05,624 units, +14%, below ~1,15,200 expected; tractor sales −7.8% (Marketcalls, Kotak Neo)",
-    "p": -2.23
-   },
-   {
-    "c": "Maruti Suzuki",
-    "t": "November sales 2,35,478 units, +2.8%, below estimates; ₹13,600 (Marketcalls)",
-    "p": -2.02
-   },
-   {
     "c": "Tata Motors PV",
-    "t": "Top Nifty gainer at ₹269.85; sales +5%, and a ₹30,000 cr Tata Sons group infusion (Marketcalls, Trendlyne)",
+    "t": "Top Nifty gainer on Tuesday (Moneycontrol, CNBC-TV18)",
     "p": 3.45
    },
    {
-    "c": "Tata Motors CV",
-    "t": "November sales 42,028 units, +18% YoY (Kotak Neo)",
+    "c": "Kotak Mahindra Bank",
+    "t": "Among Tuesday's top Nifty gainers; PL's Vaishali Parekh sees ₹490 as a buying level on dips (Moneycontrol, Business Today)",
     "p": null
    },
    {
     "c": "BEL",
-    "t": "Up to ₹419.55; India Defence index +2.1% (Marketcalls, HDFC Sky)",
+    "t": "Among top gainers; defence index +2.1%. HAL heading towards ₹5,500 after a breakout, says PL's Vaishali Parekh (Business Today, CNBC-TV18)",
     "p": 2.17
    },
    {
-    "c": "MTAR Technologies",
-    "t": "Up about 20% on a SpaceX / Bloom Energy link (Trendlyne, Business Standard)",
+    "c": "Axis Bank",
+    "t": "HSBC kept 'buy' with a ₹1,620 target; among Tuesday's top gainers (Moneycontrol)",
     "p": null
    },
    {
-    "c": "Tejas Networks",
-    "t": "Up 12% on Tata Sons' ₹7,000 cr investment across group firms (Trendlyne)",
-    "p": 12
-   },
-   {
-    "c": "Swiggy",
-    "t": "Up 7.8% (Trendlyne)",
-    "p": 7.8
-   },
-   {
-    "c": "L&T",
-    "t": "Won GRSE corvette orders worth ₹10,000–15,000 cr (Trendlyne)",
+    "c": "Zydus Lifesciences",
+    "t": "Nomura kept 'buy' with a ₹1,450 target (Moneycontrol)",
     "p": null
    },
    {
-    "c": "Sun Pharma",
-    "t": "Among top Nifty losers at ₹1,913.40 (Marketcalls, HDFC Sky)",
-    "p": -2.87
+    "c": "Bajaj Auto",
+    "t": "Top Nifty loser on Tuesday after flat November sales (Moneycontrol, CNBC-TV18)",
+    "p": -3.0
    },
    {
-    "c": "Tech Mahindra",
-    "t": "Down to ₹924.45; stock went ex-bonus (Upstox)",
-    "p": -2.74
+    "c": "M&M",
+    "t": "Among top losers; November sales +14% but below estimates (Moneycontrol, Marketcalls)",
+    "p": -2.23
+   },
+   {
+    "c": "Sun Pharma / Power Grid",
+    "t": "Among Tuesday's top Nifty losers (Moneycontrol, CNBC-TV18)",
+    "p": null
    }
   ],
   "cal": [
    {
     "d": "Wed 2 Dec",
-    "t": "RBI Monetary Policy Committee meeting begins, 2–4 Dec; more November auto sales numbers (Marketcalls, HDFC Sky)."
+    "t": "RBI Monetary Policy Committee meeting begins, 2–4 Dec (Marketcalls, HDFC Sky)."
    },
    {
     "d": "Fri 4 Dec",
-    "t": "RBI policy decision (Marketcalls, HDFC Sky). TMC Transformers and Travelstack Tech IPOs open; Indigo Paints board meets on buyback (Upstox, Business Standard)."
+    "t": "RBI policy decision; markets largely expect a 25 bp hike (CNBC-TV18). TMC Transformers and Travelstack Tech IPOs open; Indigo Paints board meets on buyback (Upstox, Business Standard)."
    },
    {
     "d": "Tue 8 Dec",
-    "t": "Nifty weekly expiry (Marketcalls)."
+    "t": "Nifty weekly expiry (SAMCO via Chanakya, Marketcalls)."
    },
    {
     "d": "8–9 Dec",
     "t": "US Fed meeting (Upstox)."
+   },
+   {
+    "d": "Tue 29 Dec",
+    "t": "Bank Nifty monthly expiry (SAMCO via Chanakya)."
    }
   ],
   "levels": [
    {
     "h": "Nifty 50 · 25,893",
-    "t": "Sudeep Shah (SBI Securities): resistance 26,030–26,050, then 26,200 and 26,350; support 25,770–25,750 (Business Standard). Vatsal Bhuva (LKP Securities): support 25,800, then 25,500; above 26,000 could open 26,500 (Business Today). Options OI for 8 Dec expiry: call walls 27,000 / 27,500, put base 25,000 / 25,500, PCR 0.91 (Marketcalls)."
+    "t": "Shrikant Chouhan (Kotak Neo): range 25,800–26,100; above 26,100 → 26,250–26,300; below 25,800 → 25,650–25,600 (Moneycontrol). Nandish Shah (HDFC Securities): resistance 26,000–26,100, support 25,550–25,700 (CNBC-TV18). Osho Krishan (Angel One): support 25,800–25,600, resistance 26,000 (CNBC-TV18). SAMCO: support 25,700/25,500, resistance 26,000/26,500 (Chanakya)."
    },
    {
     "h": "Nifty Bank · 64,168",
-    "t": "Fell 0.96% today (HDFC Sky, Marketcalls). No named-analyst levels for tomorrow were found in the sources read this evening."
+    "t": "Sudeep Shah (SBI Securities): resistance 64,600–64,700, then 65,100 and 65,500; support 63,700–63,800 (CNBC-TV18). SAMCO: support 64,000/63,000, resistance 65,000/65,500 (Chanakya)."
    }
   ],
   "commodities": {
-   "asOf": "MCX gold/silver: 3:57 PM IST (Upstox) · COMEX gold: 5:44 AM ET (Upstox) · Brent: India close (HDFC Sky) · WTI: 4:35 PM IST (AP) · USD/INR: Marketcalls post-market report; PTI reported a provisional 92.40, sources differ. MCX crude, copper, natural gas: not found for the close.",
-   "mcx": [
-    {
-     "n": "MCX Gold",
-     "u": "₹ / 10 g · 3:57 PM",
-     "v": "₹1,24,557",
-     "p": 0.45
-    },
-    {
-     "n": "MCX Silver",
-     "u": "₹ / kg · 3:57 PM",
-     "v": "₹1,52,300",
-     "p": 1.38
-    }
-   ],
+   "asOf": "Gold, 10-year yield: Tue 1 Dec 4:41 PM ET (Motley Fool) · Brent, WTI: Tue 1 Dec (Reuters via Energy News) · USD/INR: Tue close (Moneycontrol) · USD/JPY: Wed morning (investingLive). MCX prices: not found in the sources read this morning.",
+   "mcx": [],
    "intl": [
     {
      "n": "Brent crude",
-     "u": "$ / barrel · India close",
-     "v": "$91.67",
-     "p": 1.36
+     "u": "$ / barrel · Tue 1 Dec",
+     "v": "$91.58",
+     "p": 1.3
     },
     {
      "n": "WTI crude",
-     "u": "$ / barrel · 4:35 PM IST",
-     "v": "$83.92",
-     "p": 1.8
+     "u": "$ / barrel · Tue 1 Dec",
+     "v": "$83.52",
+     "p": 1.41
     },
     {
-     "n": "COMEX gold",
-     "u": "$ / oz · Tue morning (US)",
-     "v": "$3,650",
-     "p": 0.34
+     "n": "Gold",
+     "u": "$ / oz · Tue 4:41 PM ET",
+     "v": "$3,635.60",
+     "p": -0.82
+    },
+    {
+     "n": "US 10-yr yield",
+     "u": "% · Wed morning",
+     "v": "above 5%",
+     "p": null
+    },
+    {
+     "n": "USD / JPY",
+     "u": "¥ per $ · Wed morning",
+     "v": "above 160",
+     "p": null
     },
     {
      "n": "USD / INR",
-     "u": "₹ per $ · around close",
-     "v": "₹92.51",
+     "u": "₹ per $ · Tue close",
+     "v": "₹92.50",
      "p": null
     }
    ]
   },
   "sources": [
+   [
+    "Matrix News (Mint): Sensex and Nifty seen opening lower, 2 Dec",
+    "https://web.matrixnews.in/news/nfwquw2zbbv4e/sensex-and-nifty-seen-opening-lower-after-tuesdays-losses"
+   ],
+   [
+    "AIR News: FIIs buy ₹604 crore on 1 Dec",
+    "https://www.airnews.in/articles/796ddfb446-fiis-buy-604-crore-as-dii-selling-eases-on-december-1"
+   ],
+   [
+    "Motley Fool: stock market today, 1 Dec",
+    "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
+   ],
+   [
+    "TradingKey: Japan, Korea stocks open higher, 2 Dec",
+    "https://www.tradingkey.com/analysis/stocks/more/262330455-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
+   ],
+   [
+    "investingLive: Asia stock market open, 2 Dec",
+    "https://investinglive.com/stocks/asia-stock-market-open-nikkei-kospi-surge-as-wall-street-recovery-gathers-steam/"
+   ],
+   [
+    "Energy News (Reuters items), 1 Dec",
+    "https://energynews.oedigital.com/energy-markets/2026/12/01/santa-rally-coming-to-town"
+   ],
+   [
+    "Moneycontrol via TradingView: Taking Stock, 1 Dec",
+    "https://www.tradingview.com/news/moneycontrol:44b9fb323094b:0-taking-stock-nifty-slips-below-25-900-sensex-sheds-538-points-auto-stocks-drag-smallcaps-shine/"
+   ],
+   [
+    "CNBC-TV18 via TradingView: Nifty outlook for 2 Dec",
+    "https://www.tradingview.com/news/cnbctv:7e775a923094b:0/"
+   ],
+   [
+    "Chanakya (SAMCO): Nifty and Bank Nifty outlook, 2 Dec",
+    "https://chanakyanipothi.com/nifty-bank-nifty-outlook-2-december-2026/"
+   ],
+   [
+    "Business Today: Vaishali Parekh on HDFC Bank, Kotak, BEL, HAL",
+    "https://www.businesstoday.in/markets/stocks/story/hdfc-bank-kotak-bank-bel-hal-shares-what-pls-vaishali-parekh-says-570445-2026-12-01"
+   ],
+   [
+    "AP via WSB-TV: Asian shares, 1 Dec",
+    "https://www.wsbtv.com/news/business/asian-shares-trade/RKIHNJJ3E435NKGVZ3DZ75W3SM/"
+   ],
    [
     "HDFC Sky: Sensex sheds 538 pts, Nifty ends at 25,893",
     "https://hdfcsky.com/news/sensex-sheds-538-pts-nifty-ends-at-25893-on-profit-booking-weak-it-stocks-rbi-policy-in-focus"
@@ -423,44 +451,16 @@
     "https://upstox.com/news/market-news/stocks/market-wrap-dec-1-sensex-falls-538-pts-nifty-50-ends-below-25-900-as-auto-stocks-drag-bajaj-auto-top-loser/article-204264/"
    ],
    [
-    "Kotak Neo: market wrap, 1 Dec",
-    "https://www.kotakneo.com/news/market-news/stock-market-falls-amid-domestic-and-global-headwinds/"
-   ],
-   [
-    "Business Today: closing bell, 1 Dec",
-    "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-slides-538-points-nifty-settles-below-25900-whats-weighing-on-markets-570551-2026-12-01"
-   ],
-   [
     "Business Standard: market live, 1 Dec",
     "https://www.business-standard.com/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
-   ],
-   [
-    "Trendlyne: market closes lower, 1 Dec",
-    "https://trendlyne.com/posts/5970059/market-closes-lower-as-middle-east-tensions-drive-oil-prices-higher"
    ],
    [
     "AP via BNN Bloomberg: world markets, 1 Dec",
     "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/01/world-markets-are-mixed-after-technology-stocks-led-gains-on-wall-street/"
    ],
    [
-    "TradingKey: Japan, Korea stocks, 1 Dec",
-    "https://www.tradingkey.com/analysis/stocks/more/262329038-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
-   ],
-   [
-    "piqmarkets: KOSPI close, 1 Dec",
-    "https://piqmarkets.com/story/kospi-ends-tuesday-1-21-higher-as-tech-rally-runs-fourth-day"
-   ],
-   [
     "Longbridge: Hang Seng close, 1 Dec",
     "https://longbridge.com/en/news/307318370"
-   ],
-   [
-    "ABC: ASX live, 1 Dec",
-    "https://www.abc.net.au/news/2026-12-01/asx-markets-business-live-news-december-1-2026/107445458"
-   ],
-   [
-    "Upstox: gold price tracker, 1 Dec",
-    "https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-1-mcx-gold-prices-mcx-silver-rates-today-comex-gold-comex-silver-gold-prices-today-bullions-market-silver-prices-today-gold-city-prices-us-pmi-data/liveblog-204208/"
    ],
    [
     "NewsBytes: FII/DII flows, 30 Nov",

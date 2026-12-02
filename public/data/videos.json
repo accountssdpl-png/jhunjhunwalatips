@@ -1,6 +1,15 @@
 {
  "videos": [
   {
+   "date": "2026-12-02",
+   "slot": "morning",
+   "title": "सुबह की मार्केट खबर · बुधवार, 2 दिसंबर 2026",
+   "summary": "GIFT Nifty at 25,887.5 points to a flat-to-weak start after Tuesday's 0.98% fall, while Wall Street's chip rally lifts Asia and the RBI policy meeting begins (decision Friday).",
+   "file": "/videos/2026-12-02-morning.mp4",
+   "poster": "/videos/2026-12-02-morning.jpg",
+   "seconds": 226
+  },
+  {
    "date": "2026-12-01",
    "slot": "evening",
    "title": "शाम की मार्केट खबर · मंगलवार, 1 दिसंबर 2026",
@@ -260,15 +269,6 @@
    "file": "/videos/2026-11-16-evening.mp4",
    "poster": "/videos/2026-11-16-evening.jpg",
    "seconds": 267
-  },
-  {
-   "date": "2026-11-16",
-   "slot": "tips",
-   "title": "आज के 2 रिसर्च कॉल्स · 16 नवंबर 2026",
-   "summary": "Two latest open calls from a SEBI-registered firm: Waaree Energies and Blue Star (Anand Rathi, 13 Nov), with entry, target and stop-loss.",
-   "file": "/videos/2026-11-16-tips.mp4",
-   "poster": "/videos/2026-11-16-tips.jpg",
-   "seconds": 49
   }
  ]
 }
