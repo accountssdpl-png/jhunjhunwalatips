@@ -1,9 +1,5 @@
 # BJ's Share Tips: scheduled daily update
 
-> **VIDEOS STOPPED (owner's request, 7 Dec 2026).** Do not make videos, do not run `automation/video/make_video.py`,
-> do not edit `public/data/videos.json`, and do not post to YouTube or Facebook. Sections 3, 5, 6 and the
-> "8:50 AM run" are suspended. Morning and evening runs do sections 0–2, 4 and a short report only.
-
 > **Videos stopped (owner's request, 7 Dec 2026):** make no videos, do not edit `public/data/videos.json`, and do not post to YouTube or Facebook. Skip sections 3, 5 and 6 and the 8:50 AM run. Existing videos stay on the site.
 
 Two runs every weekday (Mon–Fri), IST:
