@@ -1,5 +1,7 @@
 # BJ's Share Tips: scheduled daily update
 
+> **Videos stopped (owner's request, 7 Dec 2026):** make no videos, do not edit `public/data/videos.json`, and do not post to YouTube or Facebook. Skip sections 3, 5 and 6 and the 8:50 AM run. Existing videos stay on the site.
+
 Two runs every weekday (Mon–Fri), IST:
 - **Morning run** (starts ~7:17 AM, video live by ~8 AM): pre-market brief + morning video.
 - **Evening run** (starts ~5:17 PM, video live by ~6 PM): closing wrap + evening video.
