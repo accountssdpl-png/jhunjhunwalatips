@@ -2,6 +2,15 @@
  "videos": [
   {
    "date": "2026-12-07",
+   "slot": "evening",
+   "title": "शाम की मार्केट खबर · सोमवार, 7 दिसंबर 2026",
+   "summary": "Nifty closed at the day's high of 25,921 (+0.87%) and Sensex rose 681 points as Nifty IT jumped 4.62% while Asian chip stocks slid; realty fell 2%.",
+   "file": "/videos/2026-12-07-evening.mp4",
+   "poster": "/videos/2026-12-07-evening.jpg",
+   "seconds": 284
+  },
+  {
+   "date": "2026-12-07",
    "slot": "tips",
    "title": "आज के 2 रिसर्च कॉल्स · 7 दिसंबर 2026",
    "summary": "Two open research calls from IDBI Capital Markets & Securities Ltd (SEBI RA INH000002459), 7 Dec: buy Coforge and Punjab National Bank, with entry, target and stop-loss.",
@@ -260,15 +269,6 @@
    "file": "/videos/2026-11-18-tips.mp4",
    "poster": "/videos/2026-11-18-tips.jpg",
    "seconds": 49
-  },
-  {
-   "date": "2026-11-18",
-   "slot": "morning",
-   "title": "सुबह की मार्केट खबर · बुधवार, 18 नवंबर 2026",
-   "summary": "GIFT Nifty points to a weak start after Nifty’s 25,387 close and Bank Nifty’s record; Nvidia’s strong results lift Asia, FII buying of ₹4,195 cr, crude near $93, stocks in news, IPOs and key Nifty levels.",
-   "file": "/videos/2026-11-18-morning.mp4",
-   "poster": "/videos/2026-11-18-morning.jpg",
-   "seconds": 264
   }
  ]
 }
