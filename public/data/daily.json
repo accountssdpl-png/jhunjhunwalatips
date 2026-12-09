@@ -1,16 +1,24 @@
 {
- "updatedAt": "2026-12-08T18:20:00+05:30",
+ "updatedAt": "2026-12-09T08:10:00+05:30",
  "brief": {
-  "date": "Tuesday, 8 December 2026",
-  "asOf": "Closing levels: Tuesday 8 Dec 2026 (Angel One, Business Standard, Upstox, Liquide, Business Today) · India VIX: HDFC Sky (3:46 PM data) · FII/DII provisional figures for 8 Dec not yet published in the sources read by ~6 PM IST (latest: 7 Dec; Kotak Neo, Trendlyne) · Asia: cash close as reported by SquawkNews (% only), AP for KOSPI level · Europe: open (investingLive) · Commodities: Kotak Neo, about 3:37 PM; USD/INR: intraday range (Metro Vaartha), final close not confirmed",
+  "date": "Wednesday, 9 December 2026",
+  "asOf": "Previous close: Tuesday 8 Dec 2026 (CNBC TV18 via TradingView; HDFC Sky) · GIFT Nifty: latest reading published Tuesday evening (HDFC Sky, last modified 5:10 PM IST); no Wednesday-morning reading found in the sources read · India VIX not re-checked this morning, so not shown · FII/DII: 8 Dec exchange figures (Financial Express via TheReader.AI; CNBC TV18) · US: Tuesday close (Vista Partners) · Asia: Wednesday early trade (JBizNews, Matrix News) and Tuesday close (HDFC Sky) · Commodities: US settlement Tuesday (Eurasia Business News); MCX not found in sources read this morning",
   "indices": [
+   {
+    "name": "GIFT NIFTY",
+    "val": 26170,
+    "chg": 234.65,
+    "pct": 0.9,
+    "gift": true,
+    "note": "26,170 in the latest Tuesday reading (HDFC Sky, published Tue 5:10 PM IST); change is versus Nifty's 25,935.35 Tuesday close. Asia opened lower on Wednesday and US futures dipped, so treat this as a stale cue."
+   },
    {
     "name": "NIFTY 50",
     "sym": "NSEI.INDX",
     "val": 25935.35,
-    "chg": 14.15,
-    "pct": 0.05,
-    "note": "Opened 25,885.15 and hit 26,142.05 before profit booking pared gains; 28 of 50 stocks rose (Angel One, Business Standard). Weekly expiry day."
+    "chg": -14.15,
+    "pct": -0.05,
+    "note": "Tuesday close; intraday swing high near 26,150 was not breached (CNBC TV18)."
    },
    {
     "name": "SENSEX",
@@ -18,114 +26,121 @@
     "val": 84406.94,
     "chg": -71.19,
     "pct": -0.08,
-    "note": "Intraday high 85,230.97 (+0.89%) (Business Standard, Upstox)"
+    "note": "Tuesday close (CNBC TV18, HDFC Sky)"
    },
    {
     "name": "NIFTY BANK",
     "sym": "NSEBANK.INDX",
-    "val": 64155.65,
-    "chg": -109.95,
+    "val": 64156,
+    "chg": -110,
     "pct": -0.17,
-    "note": "Opened 64,271.85, high 64,708 (Liquide); Business Today confirms down 110 pts to 64,156"
-   },
-   {
-    "name": "INDIA VIX",
-    "val": 14.41,
-    "chg": -0.54,
-    "pct": -3.61,
-    "note": "Range 14.00–14.96 (HDFC Sky, 3:46 PM data)"
+    "note": "Tuesday close, down 110 points (CNBC TV18; TheReader.AI)"
    }
   ],
-  "whyLbl": "Why the market ended flat on Tuesday",
+  "whyLbl": "What may move the market on Wednesday",
   "why": [
    {
-    "b": "Profit booking near 26,142",
-    "t": "Nifty rose to 26,142 and Sensex was up about 180 points at 3 PM before selling at higher levels erased most gains (Upstox market wrap, Business Standard)."
+    "b": "US Fed decision tonight",
+    "t": "The Fed ends its two-day meeting on Wednesday (US time) and is widely expected to raise rates by 25 basis points; the decision lands early Thursday IST (HDFC Sky, JBizNews, Matrix News)."
    },
    {
-    "b": "Banks dragged",
-    "t": "Private lenders and index heavyweights fell: Nifty Bank −0.17%, Private Bank −0.24%, PSU Bank −0.34%; Axis Bank −1.86% (Angel One, NationPress, Business Today)."
+    "b": "Asia opens lower",
+    "t": "Early Wednesday: Nikkei −1.19% to 59,300, KOSPI −1.65% (JBizNews); KOSPI was 5,251.65 (−1.44%) at 9:12 AM Seoul, with all 10 largest stocks lower (Matrix News)."
    },
    {
-    "b": "Fed caution",
-    "t": "The US Fed began its two-day meeting on 8 Dec; markets expect a 25 bp rate hike (HDFC Sky, NationPress, AP)."
+    "b": "FII sale of ₹10,230 cr",
+    "t": "FIIs sold a net ₹10,230 crore on Tuesday, the biggest one-day sale in two months, but about ₹10,153 crore came from GQG Partners' block sale in Adani Power; DIIs bought ₹14,879 crore (TheReader.AI / Financial Express; CNBC TV18)."
    },
    {
-    "b": "Brent ~$90",
-    "t": "Brent fell for a fourth day to about $90.10 (Kotak Neo); oil-sensitive stocks such as IndiGo, IOC, Asian Paints and HPCL rose about 1.7–1.8% (Upstox)."
+    "b": "Wall Street rose",
+    "t": "S&P 500 +0.48%, Nasdaq +0.84%, Dow +0.63% on Tuesday as tech rebounded; US futures were about 0.2–0.3% lower in early Asian hours (Vista Partners, JBizNews)."
    },
    {
-    "b": "Midcaps, realty, durables up",
-    "t": "Nifty Midcap 100 +0.82%; Consumer Durables +2.18% and Realty +2.00% led sectors (Angel One, Upstox, Kotak Neo)."
+    "b": "Crude near $90",
+    "t": "Brent settled at $90.75 (+0.96%) and WTI at $82.29 (+0.86%) on Tuesday (Eurasia Business News). The rupee closed provisionally 18 paise stronger at 92.54/$ (CNBC TV18)."
    }
   ],
-  "asiaLbl": "Global cues: Asia Tuesday close; Europe Tuesday open",
+  "asiaLbl": "Global cues: Asia early Wednesday / Tuesday close; US Tuesday close",
   "asia": [
    {
     "n": "Nikkei 225",
     "c": "🇯🇵 Japan",
-    "v": "—",
-    "p": 0.65,
-    "mon": "Tue cash close (SquawkNews); AP intraday had 60,012 (+0.7%)"
+    "v": "59,300.36",
+    "p": -1.19,
+    "mon": "Wed early trade (JBizNews)"
    },
    {
     "n": "KOSPI",
     "c": "🇰🇷 South Korea",
-    "v": "5,328.41",
-    "p": 2.0,
-    "mon": "Tue close (SquawkNews, AP)"
+    "v": "5,251.65",
+    "p": -1.44,
+    "mon": "Wed 9:12 AM Seoul; opened 5,241.31 (−1.63%) (Matrix News, piQ)"
+   },
+   {
+    "n": "S&P/ASX 200",
+    "c": "🇦🇺 Australia",
+    "v": "9,125.30",
+    "p": -0.11,
+    "mon": "Wed early trade (JBizNews)"
    },
    {
     "n": "Hang Seng",
     "c": "🇭🇰 Hong Kong",
-    "v": "—",
-    "p": 1.31,
-    "mon": "Tue cash close (SquawkNews)"
+    "v": "22,552.78",
+    "p": 0.9,
+    "mon": "Tue close (HDFC Sky); not yet open in sources read"
    },
    {
     "n": "Shanghai",
     "c": "🇨🇳 China",
-    "v": "—",
-    "p": 0.58,
-    "mon": "Tue cash close (SquawkNews); AP intraday had +1.1%"
+    "v": "3,639.60",
+    "p": 1.08,
+    "mon": "Tue close (HDFC Sky); not yet open in sources read"
    },
    {
     "n": "Taiwan",
     "c": "🇹🇼 Taiwan",
-    "v": "—",
-    "p": 0.2,
-    "mon": "Tue intraday (AP); close not found"
+    "v": "38,976.81",
+    "p": 0.23,
+    "mon": "Tue close (HDFC Sky)"
    },
    {
-    "n": "FTSE 100",
-    "c": "🇬🇧 UK",
+    "n": "Jakarta",
+    "c": "🇮🇩 Indonesia",
     "v": "—",
-    "p": 0.4,
-    "mon": "Tue open (investingLive)"
+    "p": -0.3,
+    "mon": "Tue (Reuters via Business Recorder)"
    },
    {
-    "n": "DAX",
-    "c": "🇩🇪 Germany",
-    "v": "—",
-    "p": 0.7,
-    "mon": "Tue open (investingLive)"
+    "n": "S&P 500",
+    "c": "🇺🇸 US",
+    "v": "7,257.08",
+    "p": 0.48,
+    "mon": "Tue close (Vista Partners)"
    },
    {
-    "n": "CAC 40",
-    "c": "🇫🇷 France",
-    "v": "—",
-    "p": 0.7,
-    "mon": "Tue open (investingLive)"
+    "n": "Dow Jones",
+    "c": "🇺🇸 US",
+    "v": "50,738.80",
+    "p": 0.63,
+    "mon": "Tue close (Vista Partners)"
+   },
+   {
+    "n": "Nasdaq",
+    "c": "🇺🇸 US",
+    "v": "24,026.11",
+    "p": 0.84,
+    "mon": "Tue close (Vista Partners)"
    }
   ],
-  "weekLbl": "Index and sector moves today, Tuesday 8 December",
+  "weekLbl": "Tuesday 8 December: India and US closes",
   "week": [
    {
-    "g": "Benchmarks"
+    "g": "India"
    },
    {
     "n": "Nifty 50",
-    "v": 0.05
+    "v": -0.05
    },
    {
     "n": "Sensex",
@@ -136,70 +151,23 @@
     "v": -0.17
    },
    {
-    "g": "Broader market"
+    "g": "United States"
    },
    {
-    "n": "Midcap 100",
-    "v": 0.82
+    "n": "S&P 500",
+    "v": 0.48
    },
    {
-    "n": "Smallcap 100",
-    "v": 0.18
+    "n": "Dow",
+    "v": 0.63
    },
    {
-    "g": "Sectors"
+    "n": "Nasdaq",
+    "v": 0.84
    },
    {
-    "n": "Consumer Durables",
-    "v": 2.18
-   },
-   {
-    "n": "Realty",
-    "v": 2.0
-   },
-   {
-    "n": "Chemicals",
-    "v": 1.76
-   },
-   {
-    "n": "Auto",
-    "v": 1.02
-   },
-   {
-    "n": "IT",
-    "v": 0.62
-   },
-   {
-    "n": "Metal",
-    "v": 0.18
-   },
-   {
-    "n": "Energy",
-    "v": 0.11
-   },
-   {
-    "n": "FMCG",
-    "v": 0.11
-   },
-   {
-    "n": "Fin Services",
-    "v": -0.1
-   },
-   {
-    "n": "Pharma",
-    "v": -0.11
-   },
-   {
-    "n": "Private Bank",
-    "v": -0.24
-   },
-   {
-    "n": "PSU Bank",
-    "v": -0.34
-   },
-   {
-    "n": "Media",
-    "v": -1.04
+    "n": "Russell 2000",
+    "v": -0.32
    }
   ],
   "fii": [
@@ -230,139 +198,129 @@
    {
     "d": "7 Dec",
     "v": 684
+   },
+   {
+    "d": "8 Dec",
+    "v": -10230
    }
   ],
   "totals": [
    [
-    "FII net, 7 Dec (8 Dec not yet out)",
-    "+₹683.64 cr",
+    "FII net, 8 Dec",
+    "−₹10,230.39 cr",
+    "neg"
+   ],
+   [
+    "DII net, 8 Dec",
+    "+₹14,879.40 cr",
     "pos"
    ],
    [
-    "DII net, 7 Dec",
-    "+₹3,344.60 cr",
-    "pos"
+    "FII net, Dec to 8 Dec",
+    "over −₹9,200 cr",
+    "neg"
    ],
    [
-    "FII net, Dec to 7 Dec (provisional)",
-    "+₹1,023.71 cr",
-    "pos"
-   ],
-   [
-    "DII net, Dec to 7 Dec (provisional)",
-    "+₹6,254.49 cr",
+    "DII net, Dec to 8 Dec",
+    "over +₹21,130 cr",
     "pos"
    ]
   ],
   "news": [
    {
-    "c": "Titan / HCL Tech",
-    "t": "Top Nifty gainers: Titan +3.43% to ₹4,828.70, HCL Tech +2.84% to ₹1,555, UltraTech +1.96%, Bajaj Finserv +1.95%, Tata Steel +1.91% (Angel One)",
-    "p": 3.43
+    "c": "Adani Power",
+    "t": "GQG Partners sold 56 crore shares (2.91% stake) for about ₹10,153 crore in an open-market deal on Tuesday; buyers not named (CNBC TV18; TheReader.AI).",
+    "p": null
    },
    {
-    "c": "BEL",
-    "t": "Top Nifty loser, −2.77% to ₹409.25; NTPC −1.90%, Axis Bank −1.86%, Adani Enterprises −1.80%, Max Healthcare −1.52% (Angel One; Upstox has BEL −3.17%)",
-    "p": -2.77
+    "c": "Bharat Forge / BEML / Data Patterns",
+    "t": "Their consortium was the lowest bidder for a ₹15,000 crore AMCA fifth-generation fighter prototype project (TheReader.AI / CNBC TV18)",
+    "p": null
    },
    {
-    "c": "Bharat Forge / Data Patterns / BEML",
-    "t": "A consortium reportedly won a ₹15,000-crore fifth-generation fighter aircraft project; Bharat Forge +6.8% to ₹1,966, Data Patterns +9.6%, BEML +1.3% (HDFC Sky, Upstox)",
-    "p": 6.8
+    "c": "Titan / Muthoot / Manappuram",
+    "t": "Rose about 3% each on Tuesday on higher gold prices (CNBC TV18)",
+    "p": null
    },
    {
-    "c": "Godrej Properties",
-    "t": "+4.6% after record sales at a Mumbai project (HDFC Sky, Upstox)",
-    "p": 4.6
+    "c": "Star Health",
+    "t": "Rose about 5% on Tuesday (CNBC TV18)",
+    "p": null
    },
    {
-    "c": "Fortis Healthcare",
-    "t": "+1.7% after agreeing to acquire 99.2% of Gleneagles Healthcare India for $235.33 million (HDFC Sky)",
-    "p": 1.7
+    "c": "SpiceJet",
+    "t": "Civil Aviation Minister said the Centre has given SpiceJet time to reorganise; the ministry is setting up a cell for passenger complaints on cancellations and refunds (TheReader.AI / CNBC TV18)",
+    "p": null
    },
    {
-    "c": "Adani Power / Adani Enterprises",
-    "t": "Adani Power −5.4% after a large block deal; Adani Enterprises fell after announcing a ₹1,000 crore NCD issue (Upstox)",
-    "p": -5.4
-   },
-   {
-    "c": "Midcaps and smallcaps",
-    "t": "KEI +4.80%, Waaree +4.27%, Voltas +3.83%; smallcaps Himadri +8.88%, R R Kabel +7.72%, Force Motors +6.47%; Wockhardt −4.02%, Tata Elxsi −3.54% (Upstox, HDFC Sky)",
+    "c": "Stocks to watch",
+    "t": "Godrej Properties, HUDCO, Vedanta Aluminium, Adani Power, SML Mahindra, Tega Industries and Aster DM Healthcare are in focus on company updates (TheReader.AI / CNBC TV18)",
     "p": null
    }
   ],
   "cal": [
    {
     "d": "Wed 9 Dec",
-    "t": "Veritas Finance (₹333–351) and InCred Holdings (₹123–130) IPOs open, 9–11 Dec; Gujarat Victory Forging IPO closes; Monomark Engineering and Swara Baby Products list (Outlook Money). SME: Aditya Creative Ornaments and Sobo Films IPOs open, 9–11 Dec."
+    "t": "US Fed ends its two-day meeting; a 25 bp rate hike is widely expected (HDFC Sky, JBizNews)."
    },
    {
     "d": "Thu 10 Dec",
-    "t": "US Fed decision ≈00:30 IST, 25 bp hike widely expected (The Library, AP); US November CPI, 7 PM IST (The Library, AP). Milestone Gears and Mehta Hitech IPOs close. Lalbaba Engineering and Social Worth Technologies IPOs open, 10–14 Dec. Encube Ethicals lists (Outlook Money)."
+    "t": "Fed decision reaches Asia early Thursday (Matrix News); US consumer price data due Thursday (Matrix News)."
    },
    {
-    "d": "Fri 11 Dec",
-    "t": "Listings: Integris Medtech, Travelstack Tech, TMC Transformers (Outlook Money)."
+    "d": "Sat 12 Dec",
+    "t": "India November CPI inflation data due (NexVani Media)."
    }
   ],
   "levels": [
    {
     "h": "Nifty 50 · 25,935",
-    "t": "Shrikant Chouhan (Kotak Securities): resistance about 26,150; a fresh uptrend needs a move above 26,050; support 25,900, then 25,800–25,725 (Business Standard, 3:58 PM). Ajit Mishra (Religare Broking): needs a sustained move above 26,000; support 25,500–25,800 (Business Today, 4:44 PM)."
+    "t": "Sudeep Shah (SBI Securities): support 25,800–25,770, hurdle 26,080–26,100; a breakout above 26,100 can trigger upside, a sustained move below 25,770 may bring selling. Hitesh Rathi (Angel One): support 25,800–25,750, then 25,500–25,450; resistance 26,000–26,200. Vatsal Bhuva (LKP Securities): support 25,750–25,800, resistance 26,100 (CNBC TV18 via TradingView / TheReader.AI, 8 Dec evening)."
    },
    {
     "h": "Sensex · 84,407",
-    "t": "Shrikant Chouhan (Kotak Securities): resistance 85,200; breakout level 84,700; support 84,300 (Business Standard)."
+    "t": "No named-analyst level found in the sources read this morning."
    },
    {
     "h": "Nifty Bank · 64,156",
-    "t": "No named-analyst level published this evening in the sources read. Liquide (no analyst named): support 64,000, resistance 64,500."
+    "t": "No named-analyst level found in the sources read this morning."
+   },
+   {
+    "h": "USD/INR · 92.54",
+    "t": "Dilip Parmar (HSL Prime Research): spot support near 92.20; 93.00 is key resistance (HDFC Sky)."
    }
   ],
   "commodities": {
-   "asOf": "MCX gold/silver, Brent, WTI: Kotak Neo closing bell, about 3:37 PM IST · Spot gold/silver: Goodreturns, 12:05 PM · USD/INR: Metro Vaartha intraday (final close not confirmed). MCX crude, copper, natural gas and COMEX settlements: not found in the sources read this evening.",
-   "mcx": [
-    {
-     "n": "MCX Gold",
-     "u": "₹ / 10 g · Feb fut, ~3:37 PM",
-     "v": "₹1,30,050",
-     "p": 0.39
-    },
-    {
-     "n": "MCX Silver",
-     "u": "₹ / kg · Mar fut, ~3:37 PM",
-     "v": "₹1,60,377",
-     "p": 1.49
-    }
-   ],
+   "asOf": "Brent/WTI: Tuesday US settlement; spot gold/silver: Kitco live readings Tuesday (Eurasia Business News) · USD/INR: provisional close Tuesday (CNBC TV18). MCX gold, silver, crude, copper, natural gas and COMEX settlements: not found in the sources read this morning.",
+   "mcx": [],
    "intl": [
     {
      "n": "Brent crude",
-     "u": "$ / barrel · Feb fut, ~3:37 PM IST",
-     "v": "$90.10",
-     "p": null
+     "u": "$ / barrel · Feb fut, Tue settle",
+     "v": "$90.75",
+     "p": 0.96
     },
     {
      "n": "WTI crude",
-     "u": "$ / barrel · Jan fut, ~3:37 PM IST",
-     "v": "$81.91",
-     "p": null
+     "u": "$ / barrel · Jan fut, Tue settle",
+     "v": "$82.29",
+     "p": 0.86
     },
     {
      "n": "Spot gold",
-     "u": "$ / oz · Tue midday IST",
-     "v": "~$3,780",
-     "p": null
+     "u": "$ / oz · Tue, Kitco live",
+     "v": "~$3,772",
+     "p": -0.24
     },
     {
      "n": "Spot silver",
-     "u": "$ / oz · Tue midday IST",
-     "v": "~$46",
-     "p": 1.0
+     "u": "$ / oz · Tue, Kitco live",
+     "v": "~$45",
+     "p": -0.44
     },
     {
      "n": "USD / INR",
-     "u": "₹ per $ · Tue range 92.46–92.68 (prev close 92.72)",
+     "u": "₹ per $ · Tue provisional close (prev 92.72)",
      "v": "₹92.54",
      "p": null
     }
@@ -370,84 +328,64 @@
   },
   "sources": [
    [
-    "Angel One: Top gainers and losers, 8 Dec",
-    "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-8-2026-titan-company-and-hcltech-gain-while-bel-drops-over-2"
+    "CNBC TV18 via TradingView: FII selling and Adani Power, 8 Dec",
+    "https://www.tradingview.com/news/cnbctv:ea5aef48d094b:0/"
    ],
    [
-    "Business Standard: Market live, 8 Dec",
-    "https://business-standard.com/markets/news/stock-market-live-december-8-nse-bse-sensex-today-nifty50-gift-nifty-ipo-today-126120800089_1.html"
+    "CNBC TV18 via TradingView: Nifty outlook for 9 Dec",
+    "https://www.tradingview.com/news/cnbctv:0cb6cd165094b:0/"
    ],
    [
-    "Business Today: Closing bell, 8 Dec",
-    "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-flat-on-weekly-expiry-heres-what-analysts-says-571953-2026-12-08"
+    "TheReader.AI: Nifty outlook for 9 Dec",
+    "https://thereader.ai/news/market/nifty-outlook-for-december-9-26100-remains-key-hurdle-ahead-of-fed-rate-decision-6b1823ba9b9280974b639ff2"
    ],
    [
-    "Kotak Neo: Closing bell, 8 Dec",
-    "https://www.kotakneo.com/news/market-news/closing-bell-8-december-2026-benchmark-indices-finish-mixed-pare-days-gains-significantly-upon-close/"
+    "TheReader.AI: FIIs offload ₹10,230 cr",
+    "https://thereader.ai/news/market/fiis-offload-10230-cr-in-largest-single-day-selling-in-2-months-diis-net-buy-14879-cr-6b1823ba9b9280974b639ff3"
    ],
    [
-    "Upstox: Market wrap, 8 Dec",
-    "https://upstox.com/news/market-news/trading/market-wrap-nifty-50-ends-in-green-and-sensex-in-red-as-profit-booking-emerges-at-higher-levels/article-204674/"
+    "TheReader.AI: Top 10@10, 8 Dec",
+    "https://thereader.ai/news/market/top-1010-adani-powers-1-billion-stake-sale-starlink-roadblock-scotch-tariff-tensions-6b18394bd718179b2884178a"
    ],
    [
-    "Upstox: Top gainers and losers, 8 Dec",
-    "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-8-titan-hcl-tech-climb-3-bel-falls-3-adani-enterprises-drops-2/article-204677/"
+    "HDFC Sky: GIFT Nifty points to higher open on Wednesday",
+    "https://hdfcsky.com/news/gift-nifty-points-to-higher-open-for-sensex-nifty-on-wednesday"
    ],
    [
-    "HDFC Sky: Market close report, 8 Dec",
-    "https://hdfcsky.com/news/market-close-report-today-december-8-2026-benchmarks-end-flat-ahead-of-fed"
+    "Vista Partners: Wall Street close, 8 Dec",
+    "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
    ],
    [
-    "HDFC Sky: India VIX, 8 Dec",
-    "https://hdfcsky.com/news/india-vix-falls-3-61percent-to-14-41-amid-nifty-options-expiry-and-sensex-recovery-dec-8-2026"
+    "Eurasia Business News: US stocks and oil, 8 Dec",
+    "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-u-s-stocks-edge-higher-before-the-fed-as-teslas-slide-deepens-oil-price-at-82/"
    ],
    [
-    "HDFC Sky: Sectoral snapshot, 8 Dec",
-    "https://hdfcsky.com/news/sectoral-snapshot-today-december-8-2026-consumer-durables-lead-it-gains-ahead-of-fed-banking-stocks-drag"
+    "JBizNews: Asian stocks slide in early trading",
+    "https://jbiznews.com/asian-stocks-slide-in-early-trading-as-fed-decision-looms/"
    ],
    [
-    "Liquide: Share market today, 8 Dec",
-    "https://blog.liquide.life/share-market-today-nifty-gains-14-points-to-25-935-sensex-slips-71-points-as-consumer-durables-and-realty-stocks-lead-gains/"
+    "Matrix News: KOSPI opens 1.6% lower",
+    "https://web.matrixnews.in/news/qc4xuhkgrau6c/south-koreas-kospi-opens-1-6-percent-lower-ahead-of-fed-decision"
    ],
    [
-    "NationPress: Sensex dips 71 as banks drag before Fed",
-    "https://www.nationpress.com/business/sensex-dips-71-as-banks-drag-before-fed"
+    "piQ: KOSPI opens 1.63% lower",
+    "https://piqmarkets.com/story/kospi-opens-1-63-lower-as-traders-await-nvidia-results-and-fed-decision"
    ],
    [
-    "Kotak Neo: FII/DII data",
-    "https://www.kotakneo.com/share-market-today/fii-dii-data/"
+    "Business Recorder (Reuters): Asian stocks and FX",
+    "https://www.brecorder.com/news/40452697/asian-stocks-slip-as-fed-hike-bets-weigh"
    ],
    [
-    "Trendlyne: FII/DII",
-    "https://trendlyne.com/macro-data/fii-dii/latest/cash-pastmonth/"
+    "Matrix News: Asian markets await the Fed",
+    "https://web.matrixnews.in/news/v3ukheewwih5e/asian-markets-rise-as-investors-await-the-federal-reserve-decision"
    ],
    [
-    "AP via KSAT: Asian stocks, 8 Dec",
-    "https://www.ksat.com/business/2026/12/08/asian-stocks-advance-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+    "NexVani Media: Markets open flat",
+    "https://nexvanimedia.com/news/gift-nifty-markets-open-flat"
    ],
    [
-    "SquawkNews: 8 Dec brief",
-    "https://squawknews.com/brief/livecast/2026-12-08"
-   ],
-   [
-    "investingLive: European open",
-    "https://investinglive.com/stocks/european-stock-market-open-stocks-find-some-breathing-room-as-tech-jitters-ease/"
-   ],
-   [
-    "Goodreturns: Gold and silver live, 8 Dec",
-    "https://www.goodreturns.in/news/gold-silver-rates-today-8-12-2026-live-updates-spot-gold-steady-silver-jumps-1-as-fed-meet-begin-1552137.html"
-   ],
-   [
-    "Metro Vaartha: Rupee, 8 Dec",
-    "https://english.metrovaartha.com/economy/market/rupee-rises-18-paise-to-9254-against-us-dollar"
-   ],
-   [
-    "Outlook Money: IPOs this week",
-    "https://www.outlookmoney.com/invest/upcoming-ipos-this-week-incred-holdings-veritas-finance-milestone-gears-december-2026"
-   ],
-   [
-    "The Library - Forex Day Open Briefing Dec 8, 2026",
-    "https://thelibraryestate.com/forex-day-open-briefing-dollar-dips-for-a-second-day-as-five-central-banks-decide-in-three-days-and-the-yen-holds-past-160-dec-8-2026/"
+    "Anand Rathi: Stocks to buy tomorrow",
+    "https://anandrathi.com/share-market-today/stocks-to-buy-tomorrow"
    ]
   ]
  },
@@ -2194,6 +2132,90 @@
    "target": 40,
    "stopLoss": 34,
    "note": "Anand Rathi \"Stocks to buy tomorrow\" page, listed under 'AR Positional' (page last updated 7 Dec 2026, 2:28 PM IST; analyst not named). Entry = reco price. SEBI RA no. from the disclaimer on the same page. Added in the 8 Dec morning run.. 8 Dec: range ₹34.7–₹35.83, close ₹34.77 (Bajaj Finserv); neither hit"
+  },
+  {
+   "publisher": "Anand Rathi Share and Stock Brokers Ltd",
+   "publisherReg": "INH000000834",
+   "sourceUrl": "https://anandrathi.com/share-market-today/stocks-to-buy-tomorrow",
+   "exchange": "NSE",
+   "side": "BUY",
+   "status": "open",
+   "cmp": null,
+   "exit": null,
+   "target2": null,
+   "buyRange": null,
+   "date": "2026-12-08",
+   "timeframe": "Positional",
+   "id": "2026-12-08-anandrathi-escorts",
+   "stock": "Escorts Kubota",
+   "symbol": "ESCORTS",
+   "entry": 2565,
+   "target": 2730,
+   "stopLoss": 2500,
+   "note": "Anand Rathi \"Stocks to buy tomorrow\" page, listed under 'AR Positional' (page last updated 8 Dec 2026, 11:28 AM IST; analyst not named; figures shown openly, not behind the unlock button). Entry = reco price. SEBI RA no. INH000000834 as used for this firm's earlier calls. Added in the 9 Dec morning run."
+  },
+  {
+   "publisher": "Anand Rathi Share and Stock Brokers Ltd",
+   "publisherReg": "INH000000834",
+   "sourceUrl": "https://anandrathi.com/share-market-today/stocks-to-buy-tomorrow",
+   "exchange": "NSE",
+   "side": "BUY",
+   "status": "open",
+   "cmp": null,
+   "exit": null,
+   "target2": null,
+   "buyRange": null,
+   "date": "2026-12-08",
+   "timeframe": "Positional",
+   "id": "2026-12-08-anandrathi-infy",
+   "stock": "Infosys",
+   "symbol": "INFY",
+   "entry": 1220,
+   "target": 1300,
+   "stopLoss": 1190,
+   "note": "Anand Rathi \"Stocks to buy tomorrow\" page, listed under 'AR Positional' (page last updated 8 Dec 2026, 11:28 AM IST; analyst not named; figures shown openly, not behind the unlock button). Entry = reco price. SEBI RA no. INH000000834 as used for this firm's earlier calls. Added in the 9 Dec morning run."
+  },
+  {
+   "publisher": "Anand Rathi Share and Stock Brokers Ltd",
+   "publisherReg": "INH000000834",
+   "sourceUrl": "https://anandrathi.com/share-market-today/stocks-to-buy-tomorrow",
+   "exchange": "NSE",
+   "side": "BUY",
+   "status": "open",
+   "cmp": null,
+   "exit": null,
+   "target2": null,
+   "buyRange": null,
+   "date": "2026-12-08",
+   "timeframe": "Positional",
+   "id": "2026-12-08-anandrathi-gallantt",
+   "stock": "Gallantt Ispat",
+   "symbol": "GALLANTT",
+   "entry": 550,
+   "target": 600,
+   "stopLoss": 530,
+   "note": "Anand Rathi \"Stocks to buy tomorrow\" page, listed under 'AR Positional' (page last updated 8 Dec 2026, 11:28 AM IST; analyst not named; figures shown openly, not behind the unlock button). Entry = reco price. SEBI RA no. INH000000834 as used for this firm's earlier calls. Added in the 9 Dec morning run."
+  },
+  {
+   "publisher": "Anand Rathi Share and Stock Brokers Ltd",
+   "publisherReg": "INH000000834",
+   "sourceUrl": "https://anandrathi.com/share-market-today/stocks-to-buy-tomorrow",
+   "exchange": "NSE",
+   "side": "BUY",
+   "status": "open",
+   "cmp": null,
+   "exit": null,
+   "target2": null,
+   "buyRange": null,
+   "date": "2026-12-08",
+   "timeframe": "Positional",
+   "id": "2026-12-08-anandrathi-irb",
+   "stock": "IRB Infrastructure Developers",
+   "symbol": "IRB",
+   "entry": 16.87,
+   "target": 18.2,
+   "stopLoss": 16.15,
+   "note": "Anand Rathi \"Stocks to buy tomorrow\" page, listed under 'AR Positional' (page last updated 8 Dec 2026, 11:28 AM IST; analyst not named; figures shown openly, not behind the unlock button). Entry = reco price. SEBI RA no. INH000000834 as used for this firm's earlier calls. Added in the 9 Dec morning run."
   }
  ]
 }
